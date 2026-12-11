@@ -1,895 +1,1326 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kuchi Abhinaya | Portfolio - Data Analyst & AI/ML</title>
-    <meta name="description" content="Personal Portfolio of Kuchi Abhinaya - B.Tech AI & Data Science Student, Aspiring Data Analyst, AI/ML Developer.">
-    <!-- Google Fonts -->
+
+    <title>Kuchi Abhinaya | Data Analyst & AI/ML Portfolio</title>
+
+    <meta name="description" content="Portfolio of Kuchi Abhinaya, B.Tech Artificial Intelligence and Data Science student, aspiring Data Analyst and AI/ML enthusiast.">
+
+    <meta name="keywords" content="Kuchi Abhinaya, Data Analyst, Data Science, Python, SQL, Power BI, AI, Machine Learning">
+
+    <meta name="author" content="Kuchi Abhinaya">
+
+    <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!-- Lucide / FontAwesome icons via SVG -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <header class="header" id="header">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-accent">KA</span>.dev
-            </a>
-            
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+<!-- ================= HEADER ================= -->
+
+<header class="header" id="header">
+    <div class="container nav-container">
+
+        <a href="#home" class="logo">
+            Abhinaya<span>.</span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#contact" class="btn btn-primary nav-btn">Let's Connect</a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+                <i class="fas fa-bars"></i>
             </button>
-
-            <nav class="nav-menu" id="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#resume" class="nav-link">Resume</a></li>
-                    <li><a href="#contact" class="nav-link nav-btn">Contact</a></li>
-                </ul>
-            </nav>
         </div>
-    </header>
 
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-        <div class="hero-bg-shapes">
-            <div class="glow-sphere glow-1"></div>
-            <div class="glow-sphere glow-2"></div>
-        </div>
-        <div class="container hero-container">
-            <div class="hero-badge">
-                <span class="status-indicator"></span> Open to Opportunities
-            </div>
-            <h1 class="hero-title">
-                Hi, I'm <span class="gradient-text">Kuchi Abhinaya</span>
-            </h1>
-            <p class="hero-headline">
-                B.Tech Artificial Intelligence & Data Science Student | Aspiring Data Analyst | Python | SQL | Power BI | AI/ML
+    </div>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero section" id="home">
+
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <p class="hero-intro">
+                Hello, I'm
             </p>
-            <div class="hero-location">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Thiruvallur, Tamil Nadu, India
-            </div>
-            <div class="hero-actions">
+
+            <h1>
+                Kuchi <span>Abhinaya</span>
+            </h1>
+
+            <h2>
+                Aspiring Data Analyst
+                <span class="hero-divider">|</span>
+                AI & Data Science Enthusiast
+            </h2>
+
+            <p class="hero-description">
+                I am a third-year B.Tech Artificial Intelligence and Data Science student
+                passionate about transforming data into meaningful insights and building
+                practical technology solutions. I enjoy working with Python, SQL, Power BI,
+                machine learning, and web technologies.
+            </p>
+
+            <div class="hero-buttons">
                 <a href="#projects" class="btn btn-primary">
-                    <span>View Projects</span>
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    Explore My Projects
+                    <i class="fas fa-arrow-right"></i>
                 </a>
-                <a href="#resume" class="btn btn-secondary">
-                    <span>View Resume</span>
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                </a>
-                <a href="https://github.com/abhinayakuchi-source" target="_blank" rel="noopener" class="btn btn-icon" aria-label="GitHub Profile">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="#contact" class="btn btn-icon" aria-label="LinkedIn Profile">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
                 </a>
             </div>
 
-            <!-- Quick highlights -->
-            <div class="hero-stats">
-                <div class="hero-stat-card">
-                    <span class="stat-num">9.3</span>
-                    <span class="stat-label">CGPA in AI & Data Science</span>
-                </div>
-                <div class="hero-stat-card">
-                    <span class="stat-num">10+</span>
-                    <span class="stat-label">End-to-End Projects</span>
-                </div>
-                <div class="hero-stat-card">
-                    <span class="stat-num">2</span>
-                    <span class="stat-label">Industry Internships</span>
-                </div>
-                <div class="hero-stat-card">
-                    <span class="stat-num">14+</span>
-                    <span class="stat-label">Certifications</span>
-                </div>
+            <div class="social-links">
+
+                <a href="https://github.com/abhinayakuchi-source"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="mailto:abhinayakuchi@gmail.com"
+                   aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
             </div>
+
         </div>
-    </section>
 
-    <!-- About Section -->
-    <section class="section about-section" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Profile Summary</span>
-                <h2 class="section-title">About Me</h2>
+
+        <div class="hero-image">
+
+            <div class="profile-card">
+
+                <div class="profile-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <h3>Kuchi Abhinaya</h3>
+
+                <p>AI & Data Science Student</p>
+
+                <div class="profile-details">
+
+                    <div>
+                        <strong>9.3</strong>
+                        <span>CGPA</span>
+                    </div>
+
+                    <div>
+                        <strong>2028</strong>
+                        <span>Graduation</span>
+                    </div>
+
+                    <div>
+                        <strong>AI & DS</strong>
+                        <span>Specialization</span>
+                    </div>
+
+                </div>
+
+                <div class="profile-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Power BI</span>
+                    <span>Data Science</span>
+                </div>
+
             </div>
-            
-            <div class="about-grid">
-                <div class="about-content">
-                    <p class="about-lead">
-                        I am a <strong>B.Tech Artificial Intelligence and Data Science</strong> student at <strong>Prathyusha Engineering College</strong> with a strong interest in Data Analytics, Artificial Intelligence, Machine Learning, and Business Intelligence. I enjoy transforming data into meaningful insights and building practical AI-powered applications.
-                    </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">Get to Know Me</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+
+                <h3>Turning Data into Meaningful Insights</h3>
+
+                <p>
+                    I am currently pursuing my third year of B.Tech in Artificial
+                    Intelligence and Data Science at Prathyusha Engineering College.
+                    I have a strong interest in data analytics, data science,
+                    artificial intelligence, and technology-driven problem solving.
+                </p>
+
+                <p>
+                    I work with Python, SQL, Excel, and Power BI to explore data,
+                    identify patterns, create visualizations, and communicate
+                    insights. I also enjoy developing practical applications
+                    using web development and backend technologies.
+                </p>
+
+                <p>
+                    Through academic projects, technical training, and hands-on
+                    learning, I continuously work on strengthening my technical
+                    knowledge and problem-solving abilities.
+                </p>
+
+                <a href="#contact" class="btn btn-primary">
+                    Get in Touch
+                </a>
+
+            </div>
+
+            <div class="about-info">
+
+                <div class="info-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h4>Degree</h4>
+                        <p>B.Tech – Artificial Intelligence & Data Science</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-university"></i>
+                    <div>
+                        <h4>College</h4>
+                        <p>Prathyusha Engineering College</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-chart-line"></i>
+                    <div>
+                        <h4>CGPA</h4>
+                        <p>9.3</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-bullseye"></i>
+                    <div>
+                        <h4>Career Interest</h4>
+                        <p>Data Analytics, Data Science & AI/ML</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+
+<section class="skills section" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">What I Work With</p>
+            <h2>Technical <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming, data analysis and automation</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>SQL</h3>
+                <p>Queries, data retrieval and database concepts</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-chart-bar"></i>
+                <h3>Power BI</h3>
+                <p>Dashboards, data modeling and visualization</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-file-excel"></i>
+                <h3>Excel</h3>
+                <p>Data cleaning, analysis and reporting</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-brain"></i>
+                <h3>Machine Learning</h3>
+                <p>Classification and predictive modeling</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Java</h3>
+                <p>Programming fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML & CSS</h3>
+                <p>Responsive web page development</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive web applications</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-node-js"></i>
+                <h3>Node.js & Express</h3>
+                <p>Backend and REST API development</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-leaf"></i>
+                <h3>MongoDB</h3>
+                <p>NoSQL database fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-cloud"></i>
+                <h3>Cloud Computing</h3>
+                <p>Cloud concepts and application development</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-git-alt"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version control and project management</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section class="projects section" id="projects">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">What I Have Built</p>
+            <h2>My <span>Projects</span></h2>
+            <p class="section-description">
+                A collection of practical projects demonstrating my skills
+                in analytics, AI/ML, web development, and cloud technologies.
+            </p>
+        </div>
+
+
+        <div class="project-filters">
+
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+            <button class="filter-btn" data-filter="powerbi">Power BI</button>
+            <button class="filter-btn" data-filter="aiml">AI / ML</button>
+            <button class="filter-btn" data-filter="web">Web Development</button>
+            <button class="filter-btn" data-filter="cloud">Cloud</button>
+
+        </div>
+
+
+        <div class="projects-grid" id="projects-grid">
+
+
+            <!-- BLINKIT -->
+
+            <article class="project-card" data-category="analytics powerbi">
+
+                <div class="project-icon">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Data Analytics · Power BI</span>
+
+                    <h3>Blinkit Sales Analytics</h3>
+
                     <p>
-                        I have hands-on experience with <strong>Python, SQL, Power BI, Excel, Machine Learning, Deep Learning, Flask, Streamlit, MongoDB</strong>, and modern web technologies. I have worked on diverse projects involving sales analytics, student performance analysis, plant disease detection, waste classification, medical image diagnostics, image captioning, disaster relief, and cloud-based applications.
+                        An interactive Power BI analytics project designed to
+                        explore retail sales performance, product trends,
+                        outlet performance, and business insights.
                     </p>
-                    <p>
-                        I am currently developing my skills in advanced data analytics, AI/ML, full-stack AI applications, cloud computing, and software development while preparing for opportunities in data analytics and technology.
-                    </p>
-                    
-                    <div class="focus-areas">
-                        <h4 class="focus-title">Core Career Focus:</h4>
-                        <div class="focus-tags">
-                            <span class="tag">Data Analytics</span>
-                            <span class="tag">Business Intelligence</span>
-                            <span class="tag">Artificial Intelligence</span>
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">Data Science</span>
-                        </div>
-                    </div>
-                </div>
 
-                <div class="about-cards-col">
-                    <div class="info-card">
-                        <div class="info-card-icon">🎓</div>
-                        <div class="info-card-text">
-                            <h4>Education</h4>
-                            <p>B.Tech in Artificial Intelligence and Data Science</p>
-                            <span class="info-sub">Prathyusha Engineering College • CGPA: 9.3</span>
-                        </div>
-                    </div>
-                    <div class="info-card">
-                        <div class="info-card-icon">🏆</div>
-                        <div class="info-card-text">
-                            <h4>Academic Excellence</h4>
-                            <p>Achieved <strong>'O' Grades in all subjects</strong> in previous semester</p>
-                            <span class="info-sub">Top academic performance</span>
-                        </div>
-                    </div>
-                    <div class="info-card">
-                        <div class="info-card-icon">💼</div>
-                        <div class="info-card-text">
-                            <h4>Hands-on Experience</h4>
-                            <p>Data/AI Intern at Thiranex & Python Intern at InternPe</p>
-                            <span class="info-sub">Data Cleaning, EDA, Predictive Modeling</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section skills-section" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Technical Expertise</span>
-                <h2 class="section-title">Skills & Competencies</h2>
-            </div>
-
-            <div class="skills-grid">
-                <!-- Data Analytics -->
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="cat-icon analytics-icon">📊</div>
-                        <h3>Data Analytics</h3>
-                    </div>
-                    <ul class="skill-pill-list">
-                        <li>Power BI</li>
-                        <li>Excel</li>
-                        <li>SQL</li>
-                        <li>Data Cleaning</li>
-                        <li>Exploratory Data Analysis (EDA)</li>
-                        <li>Data Visualization</li>
-                        <li>Dashboard Development</li>
-                        <li>Advanced Data Analytics</li>
-                    </ul>
-                </div>
-
-                <!-- AI / Machine Learning -->
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="cat-icon aiml-icon">🧠</div>
-                        <h3>AI & Machine Learning</h3>
-                    </div>
-                    <ul class="skill-pill-list">
-                        <li>Machine Learning</li>
-                        <li>Deep Learning</li>
-                        <li>TensorFlow</li>
-                        <li>PyTorch</li>
-                        <li>Computer Vision</li>
-                        <li>Natural Language Processing (NLP)</li>
-                        <li>Image Captioning</li>
-                        <li>Linear Regression & Classification</li>
-                    </ul>
-                </div>
-
-                <!-- Programming Languages -->
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="cat-icon dev-icon">💻</div>
-                        <h3>Programming</h3>
-                    </div>
-                    <ul class="skill-pill-list">
-                        <li>Python</li>
-                        <li>Java</li>
-                        <li>SQL</li>
-                        <li>JavaScript</li>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                    </ul>
-                </div>
-
-                <!-- Development & Frameworks -->
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="cat-icon framework-icon">⚡</div>
-                        <h3>Development & Databases</h3>
-                    </div>
-                    <ul class="skill-pill-list">
-                        <li>Streamlit</li>
-                        <li>Flask</li>
-                        <li>Node.js</li>
-                        <li>Express.js</li>
-                        <li>MongoDB</li>
-                        <li>SQLite</li>
-                        <li>REST APIs</li>
-                    </ul>
-                </div>
-
-                <!-- Cloud & Tools -->
-                <div class="skill-category-card full-width-card">
-                    <div class="skill-cat-header">
-                        <div class="cat-icon tools-icon">☁️</div>
-                        <h3>Cloud & Developer Tools</h3>
-                    </div>
-                    <ul class="skill-pill-list">
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>Firebase</li>
-                        <li>MongoDB Atlas</li>
-                        <li>Cloud Computing</li>
-                        <li>Render</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section with Filtering -->
-    <section class="section projects-section" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Portfolio Work</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-desc">Explore projects across Data Analytics, AI/ML, Deep Learning, Cloud, and Full-Stack Development.</p>
-            </div>
-
-            <!-- Filter Buttons -->
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All Projects</button>
-                <button class="filter-btn" data-filter="analytics">Data Analytics</button>
-                <button class="filter-btn" data-filter="powerbi">Power BI</button>
-                <button class="filter-btn" data-filter="aiml">AI / ML</button>
-                <button class="filter-btn" data-filter="deeplearning">Deep Learning</button>
-                <button class="filter-btn" data-filter="web">Web Development</button>
-                <button class="filter-btn" data-filter="cloud">Cloud</button>
-                <button class="filter-btn" data-filter="other">Other Projects</button>
-            </div>
-
-            <!-- Projects Grid -->
-            <div class="projects-grid" id="projects-grid">
-
-                <!-- Project 1: Sales Analytics and Forecasting -->
-                <div class="project-card" data-category="analytics aiml">
-                    <div class="project-category-badge">Data Analytics & AI/ML</div>
-                    <h3 class="project-title">Sales Analytics and Forecasting</h3>
-                    <p class="project-description">
-                        A data analytics and forecasting project that analyzes sales data and uses Linear Regression to identify trends, analyze patterns, and generate future sales predictions.
-                    </p>
-                    <div class="project-tech-stack">
-                        <span>Python</span>
-                        <span>MongoDB</span>
-                        <span>Linear Regression</span>
-                        <span>Data Analytics</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/Sales-Analytics-and-Forecasting" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 2: Student Performance Analysis Dashboard -->
-                <div class="project-card" data-category="analytics powerbi">
-                    <div class="project-category-badge">Power BI & Analytics</div>
-                    <h3 class="project-title">Student Performance Analysis Dashboard</h3>
-                    <p class="project-description">
-                        An interactive Power BI dashboard designed to analyze student academic performance and present key performance metrics through comprehensive visual dashboards.
-                    </p>
-                    <div class="project-tech-stack">
+                    <div class="project-tech">
                         <span>Power BI</span>
-                        <span>Excel</span>
+                        <span>DAX</span>
                         <span>Data Visualization</span>
-                        <span>EDA</span>
                     </div>
+
                     <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/Student-Performance-Analysis-Dashboard" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
+                        <a href="https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
+
                 </div>
 
-                <!-- Project 3: PlantGuard AI -->
-                <div class="project-card" data-category="aiml deeplearning">
-                    <div class="project-category-badge">Deep Learning & Computer Vision</div>
-                    <h3 class="project-title">PlantGuard AI</h3>
-                    <p class="project-description">
-                        An AI-powered plant disease detection system trained using the PlantVillage dataset. Identifies various plant diseases from uploaded leaf images using deep learning.
+            </article>
+
+
+            <!-- STUDENT PERFORMANCE -->
+
+            <article class="project-card" data-category="analytics powerbi">
+
+                <div class="project-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Data Analytics · Power BI</span>
+
+                    <h3>Student Performance Analysis</h3>
+
+                    <p>
+                        A Power BI dashboard that analyzes student academic
+                        performance and presents useful insights through
+                        interactive visualizations.
                     </p>
-                    <div class="project-tech-stack">
-                        <span>Python</span>
-                        <span>TensorFlow</span>
-                        <span>Deep Learning</span>
-                        <span>Computer Vision</span>
-                        <span>Streamlit</span>
+
+                    <div class="project-tech">
+                        <span>Power BI</span>
+                        <span>Data Analysis</span>
+                        <span>Visualization</span>
                     </div>
+
                     <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/PlantGuard-AI" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
+                        <a href="https://github.com/abhinayakuchi-source/student-performance-PowerBI"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
+
                 </div>
 
-                <!-- Project 4: Smart Waste Classification -->
-                <div class="project-card" data-category="aiml deeplearning">
-                    <div class="project-category-badge">Deep Learning & MobileNet</div>
-                    <h3 class="project-title">Smart Waste Classification</h3>
-                    <p class="project-description">
-                        A computer vision application that classifies waste into different categories using a MobileNet-based deep learning architecture, achieving approximately 87.52% validation accuracy.
+            </article>
+
+
+            <!-- FINTRACK -->
+
+            <article class="project-card" data-category="web">
+
+                <div class="project-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Web Development</span>
+
+                    <h3>FinTrack – Personal Finance Tracker</h3>
+
+                    <p>
+                        A personal finance application for managing income,
+                        expenses, transactions, categories, and financial
+                        summaries with interactive charts.
                     </p>
-                    <div class="project-tech-stack">
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/"
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo <i class="fas fa-external-link-alt"></i>
+                        </a>
+
+                        <a href="https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SMARTCART -->
+
+            <article class="project-card" data-category="web">
+
+                <div class="project-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Web Development</span>
+
+                    <h3>SmartCart – E-Commerce Store</h3>
+
+                    <p>
+                        A React-based e-commerce application that displays
+                        products using an external API and provides a
+                        shopping interface.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>JavaScript</span>
+                        <span>Vite</span>
+                        <span>API</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://smartcart-store.netlify.app/"
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PLACEMENT TRACKER -->
+
+            <article class="project-card" data-category="analytics powerbi">
+
+                <div class="project-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Data Analytics</span>
+
+                    <h3>Placement Tracker Dashboard</h3>
+
+                    <p>
+                        A student placement tracking project designed to
+                        organize placement-related information and present
+                        student placement insights.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Power BI</span>
+                        <span>Data Analysis</span>
+                        <span>Dashboard</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SMART WASTE -->
+
+            <article class="project-card" data-category="aiml">
+
+                <div class="project-icon">
+                    <i class="fas fa-recycle"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">AI / Machine Learning</span>
+
+                    <h3>Smart Waste Classification</h3>
+
+                    <p>
+                        An image classification project using MobileNet
+                        to identify waste categories and support
+                        intelligent waste segregation.
+                    </p>
+
+                    <div class="project-tech">
                         <span>Python</span>
                         <span>TensorFlow</span>
                         <span>MobileNet</span>
                         <span>Deep Learning</span>
-                        <span>Streamlit</span>
                     </div>
+
                     <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/smart-waste-classifier" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
+                        <a href="https://github.com/abhinayakuchi-source/smart-waste-classifier"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
+
                 </div>
 
-                <!-- Project 5: Medical Image Diagnostics -->
-                <div class="project-card" data-category="aiml deeplearning">
-                    <div class="project-category-badge">Healthcare AI & EfficientNet</div>
-                    <h3 class="project-title">Medical Image Diagnostics</h3>
-                    <p class="project-description">
-                        A deep learning-based medical image classification project that analyzes chest X-ray images using EfficientNetB0 for diagnostic support.
+            </article>
+
+
+            <!-- CARBON FOOTPRINT -->
+
+            <article class="project-card" data-category="cloud web">
+
+                <div class="project-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Cloud · Web Development</span>
+
+                    <h3>Personal Carbon Footprint Tracker</h3>
+
+                    <p>
+                        A cloud-based application concept for calculating
+                        personal carbon emissions from lifestyle activities
+                        and presenting historical analytics and recommendations.
                     </p>
-                    <div class="project-tech-stack">
-                        <span>Python</span>
-                        <span>TensorFlow</span>
-                        <span>EfficientNetB0</span>
-                        <span>Computer Vision</span>
-                        <span>Streamlit</span>
+
+                    <div class="project-tech">
+                        <span>Cloud</span>
+                        <span>Web Development</span>
+                        <span>Database</span>
+                        <span>Analytics</span>
                     </div>
+
                     <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/MEDICAL-IMAGE-DIAGNOSTICS" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
+                        <a href="https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
+
                 </div>
 
-                <!-- Project 6: Image Captioning System -->
-                <div class="project-card" data-category="aiml deeplearning">
-                    <div class="project-category-badge">Computer Vision + NLP</div>
-                    <h3 class="project-title">Image Captioning System</h3>
-                    <p class="project-description">
-                        An AI-powered image captioning system that integrates computer vision and natural language processing using ResNet50 to automatically generate textual descriptions for images.
-                    </p>
-                    <div class="project-tech-stack">
-                        <span>Python</span>
-                        <span>Deep Learning</span>
-                        <span>ResNet50</span>
-                        <span>NLP</span>
-                        <span>Streamlit</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/image-captioning-system" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
-                        </a>
-                    </div>
+            </article>
+
+
+            <!-- DISASTER RELIEF -->
+
+            <article class="project-card" data-category="web">
+
+                <div class="project-icon">
+                    <i class="fas fa-hands-helping"></i>
                 </div>
 
-                <!-- Project 7: Disaster Relief Volunteer Portal -->
-                <div class="project-card" data-category="web cloud">
-                    <div class="project-category-badge">Web Development & Cloud</div>
-                    <h3 class="project-title">Disaster Relief Volunteer Portal</h3>
-                    <p class="project-description">
-                        A web-based platform designed to connect disaster relief volunteers with coordination and relief activities during emergency response situations.
+                <div class="project-content">
+
+                    <span class="project-category">Web Development</span>
+
+                    <h3>Disaster Relief Volunteer Portal</h3>
+
+                    <p>
+                        A web-based project focused on connecting volunteers
+                        and supporting the coordination of disaster relief
+                        activities.
                     </p>
-                    <div class="project-tech-stack">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>Firebase</span>
-                        <span>HTML/CSS</span>
+
+                    <div class="project-tech">
+                        <span>Web Development</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
                         <span>JavaScript</span>
                     </div>
+
                     <div class="project-links">
-                        <a href="https://github.com/abhinayakuchi-source/Disaster-Relief-Volunteer-Portal-cc" target="_blank" rel="noopener" class="btn btn-sm btn-github">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            GitHub Repo
+                        <a href="https://github.com/abhinayakuchi-source/Disaster-Relief-Volunteer-Portal-cc"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
+
                 </div>
 
-                <!-- Project 8: Blockchain Cloud Land Record Management -->
-                <div class="project-card" data-category="cloud web">
-                    <div class="project-category-badge">Blockchain & Cloud</div>
-                    <h3 class="project-title">Blockchain Cloud Land Record Management</h3>
-                    <p class="project-description">
-                        A cloud-based land record management system maintaining transparent and traceable land ownership records featuring user authentication, record management, ownership transfer, blockchain ledger, and MongoDB Atlas integration.
+            </article>
+
+
+            <!-- PLANTGUARD -->
+
+            <article class="project-card" data-category="aiml">
+
+                <div class="project-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">AI / Deep Learning</span>
+
+                    <h3>PlantGuard AI</h3>
+
+                    <p>
+                        A plant disease detection project using image
+                        classification to identify tomato plant disease
+                        patterns from leaf images.
                     </p>
-                    <div class="project-tech-stack">
+
+                    <div class="project-tech">
                         <span>Python</span>
-                        <span>Flask</span>
-                        <span>MongoDB Atlas</span>
-                        <span>Blockchain</span>
+                        <span>Deep Learning</span>
+                        <span>Image Classification</span>
                     </div>
-                    <div class="project-links">
-                        <span class="badge-feature">User Auth • Ledger • Atlas</span>
-                    </div>
+
                 </div>
 
-                <!-- Project 9: Cloud-Based Hotel Room Maintenance Tracker -->
-                <div class="project-card" data-category="cloud web">
-                    <div class="project-category-badge">Cloud Application</div>
-                    <h3 class="project-title">Hotel Room Maintenance Tracker</h3>
-                    <p class="project-description">
-                        A full-stack web application designed for managing hotel room maintenance workflows and statuses with cloud backend deployment.
-                    </p>
-                    <div class="project-tech-stack">
-                        <span>React</span>
-                        <span>Backend APIs</span>
-                        <span>Cloud Deployment</span>
-                        <span>Render</span>
-                    </div>
-                    <div class="project-links">
-                        <span class="badge-feature">Deployed on Render</span>
-                    </div>
+            </article>
+
+
+            <!-- MEDICAL IMAGE -->
+
+            <article class="project-card" data-category="aiml">
+
+                <div class="project-icon">
+                    <i class="fas fa-heartbeat"></i>
                 </div>
 
-                <!-- Project 10: Gas Bill Reminder -->
-                <div class="project-card" data-category="web">
-                    <div class="project-category-badge">Full-Stack Web App</div>
-                    <h3 class="project-title">Gas Bill Reminder</h3>
-                    <p class="project-description">
-                        A web application managing user registration and automated gas bill reminder functionality through scheduled email notifications via Nodemailer.
-                    </p>
-                    <div class="project-tech-stack">
-                        <span>Node.js</span>
-                        <span>Express.js</span>
-                        <span>MongoDB</span>
-                        <span>Nodemailer</span>
-                    </div>
-                    <div class="project-links">
-                        <span class="badge-feature">Automated Email Notifications</span>
-                    </div>
-                </div>
+                <div class="project-content">
 
-                <!-- Project 11: Other Projects -->
-                <div class="project-card" data-category="other">
-                    <div class="project-category-badge">Interactive Applications</div>
-                    <h3 class="project-title">Games & Utility Systems</h3>
-                    <p class="project-description">
-                        Developed multiple desktop and web utilities including:
+                    <span class="project-category">AI / Deep Learning</span>
+
+                    <h3>Medical Image Diagnostics</h3>
+
+                    <p>
+                        An AI-based medical image analysis project exploring
+                        deep learning classification and Grad-CAM
+                        visualization for model interpretation.
                     </p>
-                    <ul class="other-projects-list">
-                        <li><strong>Snake Game</strong> (Python/JS interactive game)</li>
-                        <li><strong>Tic-Tac-Toe</strong> (Interactive strategy game)</li>
-                        <li><strong>Connect Four</strong> (Grid logic gameplay)</li>
-                        <li><strong>Simple Calculator</strong> (Mathematical evaluation app)</li>
-                        <li><strong>Student Management System</strong> (Records & operations system)</li>
-                    </ul>
-                    <div class="project-tech-stack">
+
+                    <div class="project-tech">
                         <span>Python</span>
-                        <span>Data Structures</span>
-                        <span>Logic Design</span>
+                        <span>EfficientNetB0</span>
+                        <span>Grad-CAM</span>
+                        <span>Deep Learning</span>
                     </div>
+
                 </div>
 
-            </div>
+            </article>
+
+
+            <!-- IMAGE CAPTIONING -->
+
+            <article class="project-card" data-category="aiml">
+
+                <div class="project-icon">
+                    <i class="fas fa-image"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">AI / Deep Learning</span>
+
+                    <h3>Image Captioning System</h3>
+
+                    <p>
+                        A deep learning project that explores automatic
+                        generation of natural language descriptions
+                        for input images.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Deep Learning</span>
+                        <span>NLP</span>
+                        <span>Computer Vision</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- GAS BILL REMINDER -->
+
+            <article class="project-card" data-category="cloud web">
+
+                <div class="project-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Cloud Computing</span>
+
+                    <h3>Gas Bill Reminder</h3>
+
+                    <p>
+                        A cloud computing academic project designed to
+                        support gas bill tracking and reminder management.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Cloud Computing</span>
+                        <span>Web Technologies</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- HOTEL MAINTENANCE -->
+
+            <article class="project-card" data-category="cloud web">
+
+                <div class="project-icon">
+                    <i class="fas fa-hotel"></i>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">Cloud Computing</span>
+
+                    <h3>Hotel Room Maintenance Tracker</h3>
+
+                    <p>
+                        An academic project focused on organizing hotel
+                        room maintenance information and tracking
+                        maintenance-related requests.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Cloud Computing</span>
+                        <span>Web Technologies</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
         </div>
-    </section>
 
-    <!-- Internship Experience Section -->
-    <section class="section experience-section" id="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Work History</span>
-                <h2 class="section-title">Internship Experience</h2>
-            </div>
+    </div>
 
-            <div class="timeline-container">
+</section>
 
-                <!-- Experience 1 -->
-                <div class="timeline-card">
-                    <div class="timeline-icon">💼</div>
-                    <div class="timeline-body">
-                        <div class="timeline-header-row">
-                            <div>
-                                <h3 class="timeline-role">Data / AI Intern</h3>
-                                <h4 class="timeline-company">Thiranex</h4>
-                            </div>
-                            <span class="timeline-tag">Internship</span>
-                        </div>
-                        <div class="timeline-details">
-                            <p><strong>Core Responsibilities & Skills Applied:</strong></p>
-                            <ul class="exp-bullet-list">
-                                <li><strong>Data Cleaning & Preprocessing:</strong> Handled missing values, outliers, and data transformations for structured analytics.</li>
-                                <li><strong>Exploratory Data Analysis (EDA):</strong> Discovered statistical distributions, trends, and correlations across large datasets.</li>
-                                <li><strong>Data Visualization:</strong> Built intuitive visual summaries to communicate data patterns clearly.</li>
-                                <li><strong>Predictive Modelling:</strong> Applied machine learning algorithms to solve real-world problems.</li>
-                            </ul>
-                            <div class="exp-projects">
-                                <span class="exp-proj-title">Key Projects:</span>
-                                <span class="badge-highlight">Disease Prediction</span>
-                                <span class="badge-highlight">Credit Scoring</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
 
-                <!-- Experience 2 -->
-                <div class="timeline-card">
-                    <div class="timeline-icon">🐍</div>
-                    <div class="timeline-body">
-                        <div class="timeline-header-row">
-                            <div>
-                                <h3 class="timeline-role">Python Intern</h3>
-                                <h4 class="timeline-company">InternPe</h4>
-                            </div>
-                            <span class="timeline-tag">Internship</span>
-                        </div>
-                        <div class="timeline-details">
-                            <p><strong>Core Responsibilities & Built Projects:</strong></p>
-                            <ul class="exp-bullet-list">
-                                <li>Strengthened core Python programming, object-oriented principles, algorithmic problem solving, and UI interactions.</li>
-                                <li>Designed and delivered structured application logic for interactive games and utility applications.</li>
-                            </ul>
-                            <div class="exp-projects">
-                                <span class="exp-proj-title">Projects Built:</span>
-                                <span class="badge-highlight">Digital Clock</span>
-                                <span class="badge-highlight">Tic-Tac-Toe</span>
-                                <span class="badge-highlight">Snake Game</span>
-                                <span class="badge-highlight">Connect Four</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+<!-- ================= EXPERIENCE SECTION ================= -->
 
-            </div>
+<section class="experience section" id="experience">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">My Professional Journey</p>
+            <h2>Training & <span>Experience</span></h2>
         </div>
-    </section>
 
-    <!-- Certifications Section -->
-    <section class="section certifications-section" id="certifications">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Credentials & Courses</span>
-                <h2 class="section-title">Certifications & Programs</h2>
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <h3>Data Analytics Internship</h3>
+
+                    <p class="timeline-company">
+                        Data Analytics Training / Internship
+                    </p>
+
+                    <p>
+                        Gained practical exposure to data analytics concepts,
+                        data handling, analysis, and visualization.
+                    </p>
+
+                </div>
+
             </div>
 
-            <div class="certifications-grid">
-                <div class="cert-card">
-                    <div class="cert-badge">🏅 Elite + Silver</div>
-                    <h4 class="cert-name">Introduction to IoT</h4>
-                    <span class="cert-issuer">NPTEL</span>
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-laptop-code"></i>
                 </div>
-                <div class="cert-card">
-                    <div class="cert-badge">📜 Certification</div>
-                    <h4 class="cert-name">Python for Data Science</h4>
-                    <span class="cert-issuer">NPTEL</span>
+
+                <div class="timeline-content">
+
+                    <h3>She Builds – Technical Training</h3>
+
+                    <p class="timeline-company">
+                        Oracle Partnership Program
+                    </p>
+
+                    <p>
+                        Worked with web development technologies and
+                        explored HTML, CSS, Bootstrap, JavaScript,
+                        Node.js, npm, TypeScript, ES6, and React concepts.
+                    </p>
+
                 </div>
-                <div class="cert-card">
-                    <div class="cert-badge">🤖 GenAI</div>
-                    <h4 class="cert-name">Programming with Generative AI</h4>
-                    <span class="cert-issuer">NPTEL</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">🐍 Python</div>
-                    <h4 class="cert-name">Python Certification</h4>
-                    <span class="cert-issuer">Infosys Springboard</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">🧠 Artificial Intelligence</div>
-                    <h4 class="cert-name">Artificial Intelligence</h4>
-                    <span class="cert-issuer">IBM SkillsBuild</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">💡 GenAI Literacy</div>
-                    <h4 class="cert-name">Generative AI Literacy</h4>
-                    <span class="cert-issuer">FutureSkills Prime + NASSCOM</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">📊 Analytics</div>
-                    <h4 class="cert-name">Excel</h4>
-                    <span class="cert-issuer">Coursera</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">⚙️ Machine Learning</div>
-                    <h4 class="cert-name">Machine Learning for Beginners</h4>
-                    <span class="cert-issuer">Simplilearn</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">☕ Java</div>
-                    <h4 class="cert-name">Java</h4>
-                    <span class="cert-issuer">SoloLearn</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">☁️ Cloud</div>
-                    <h4 class="cert-name">Introduction to Cloud</h4>
-                    <span class="cert-issuer">AWS</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">💼 Enterprise</div>
-                    <h4 class="cert-name">ServiceNow Learning Programs</h4>
-                    <span class="cert-issuer">ServiceNow</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">🚀 Program</div>
-                    <h4 class="cert-name">InternSpark AI</h4>
-                    <span class="cert-issuer">InternSpark</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">🔍 Data Quest</div>
-                    <h4 class="cert-name">DataQuezt</h4>
-                    <span class="cert-issuer">DataQuezt</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">🏆 Hackathon</div>
-                    <h4 class="cert-name">Learnathon 2026</h4>
-                    <span class="cert-issuer">Learnathon</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">💼 Work Experience</div>
-                    <h4 class="cert-name">Thiranex Internship Certificate</h4>
-                    <span class="cert-issuer">Thiranex</span>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge">💼 Work Experience</div>
-                    <h4 class="cert-name">InternPe Internship Certificate</h4>
-                    <span class="cert-issuer">InternPe</span>
-                </div>
+
             </div>
+
         </div>
-    </section>
 
-    <!-- Education Section -->
-    <section class="section education-section" id="education">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Academic Background</span>
-                <h2 class="section-title">Education</h2>
-            </div>
+    </div>
 
-            <div class="education-grid">
-                <!-- B.Tech -->
-                <div class="edu-card featured-edu">
-                    <div class="edu-top">
-                        <span class="edu-level">Undergraduate Degree</span>
-                        <span class="edu-grade-badge">CGPA: 9.3</span>
-                    </div>
-                    <h3 class="edu-degree">B.Tech – Artificial Intelligence & Data Science</h3>
-                    <h4 class="edu-school">Prathyusha Engineering College</h4>
-                    <div class="edu-achievement-box">
-                        <span class="star-icon">🌟</span>
-                        <span><strong>Academic Achievement:</strong> Achieved <strong>'O' Grades in all subjects</strong> in the previous semester.</span>
-                    </div>
-                </div>
+</section>
 
-                <!-- Intermediate -->
-                <div class="edu-card">
-                    <div class="edu-top">
-                        <span class="edu-level">Intermediate / 12th Standard</span>
-                        <span class="edu-score-badge">980 / 1000</span>
-                    </div>
-                    <h3 class="edu-degree">Higher Secondary (Intermediate)</h3>
-                    <h4 class="edu-school">Narayana Junior College, Nellore</h4>
-                </div>
 
-                <!-- SSC -->
-                <div class="edu-card">
-                    <div class="edu-top">
-                        <span class="edu-level">Secondary School Certificate (10th)</span>
-                        <span class="edu-score-badge">573 / 600</span>
-                    </div>
-                    <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
-                    <h4 class="edu-school">Don Bosco English Medium High School, Kaluvai, Nellore District</h4>
-                </div>
-            </div>
+<!-- ================= CERTIFICATIONS SECTION ================= -->
+
+<section class="certifications section" id="certifications">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">Continuous Learning</p>
+            <h2>Certifications & <span>Learning</span></h2>
         </div>
-    </section>
 
-    <!-- Resume Section -->
-    <section class="section resume-section" id="resume">
-        <div class="container">
-            <div class="resume-wrapper">
-                <div class="resume-content">
-                    <div class="section-header text-left">
-                        <span class="section-subtitle">Curriculum Vitae</span>
-                        <h2 class="section-title text-white">Download Resume</h2>
-                        <p class="resume-desc">
-                            Get a formatted, printer-friendly PDF summary of my academic background, technical skills in Data Analytics and AI/ML, project portfolio, and internship credentials.
-                        </p>
-                    </div>
+        <div class="certifications-grid">
 
-                    <div class="resume-highlights">
-                        <div class="resume-chip">✓ Verified CGPA: 9.3</div>
-                        <div class="resume-chip">✓ Python, SQL, Power BI & Deep Learning</div>
-                        <div class="resume-chip">✓ 2 Industry Internships</div>
-                        <div class="resume-chip">✓ 14+ Certified Credentials</div>
-                    </div>
-
-                    <div class="resume-btn-group">
-                        <button id="download-resume-btn" class="btn btn-primary btn-large">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                            <span>Download Resume (PDF)</span>
-                        </button>
-                        <button id="print-resume-btn" class="btn btn-outline-white">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-                            <span>Print Summary</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Live Printable Resume Preview Sheet -->
-                <div class="resume-preview-sheet" id="printable-resume">
-                    <div class="sheet-header">
-                        <h2>KUCHI ABHINAYA</h2>
-                        <p class="sheet-headline">B.Tech Artificial Intelligence & Data Science Student | Aspiring Data Analyst</p>
-                        <p class="sheet-meta">Thiruvallur, Tamil Nadu, India • GitHub: github.com/abhinayakuchi-source</p>
-                    </div>
-                    <div class="sheet-section">
-                        <h3>CAREER OBJECTIVE</h3>
-                        <p>B.Tech AI & Data Science student with CGPA 9.3 targeting Data Analytics, BI, and AI/ML roles. Proficient in Python, SQL, Power BI, and Deep Learning with end-to-end project execution experience.</p>
-                    </div>
-                    <div class="sheet-section">
-                        <h3>EDUCATION</h3>
-                        <p><strong>B.Tech – Artificial Intelligence and Data Science</strong> | Prathyusha Engineering College (CGPA: 9.3)</p>
-                        <p><em>Academic Honor: Achieved 'O' grades in all subjects in previous semester.</em></p>
-                        <p><strong>Intermediate (12th):</strong> Narayana Junior College, Nellore (980/1000)</p>
-                        <p><strong>SSC (10th):</strong> Don Bosco English Medium High School, Kaluvai (573/600)</p>
-                    </div>
-                    <div class="sheet-section">
-                        <h3>TECHNICAL SKILLS</h3>
-                        <p><strong>Analytics:</strong> Power BI, Excel, SQL, Data Cleaning, EDA, Visualization, Dashboards</p>
-                        <p><strong>AI/ML:</strong> Machine Learning, Deep Learning, TensorFlow, PyTorch, Computer Vision, NLP</p>
-                        <p><strong>Programming & Web:</strong> Python, Java, SQL, JavaScript, HTML/CSS, Flask, Streamlit, Node.js, Express.js</p>
-                        <p><strong>Cloud & DB:</strong> MongoDB, MongoDB Atlas, Firebase, SQLite, Git, GitHub, Render</p>
-                    </div>
-                    <div class="sheet-section">
-                        <h3>KEY PROJECTS</h3>
-                        <p><strong>Sales Analytics & Forecasting:</strong> Linear regression sales forecasting in Python with MongoDB.</p>
-                        <p><strong>Student Performance Dashboard:</strong> Interactive Power BI & Excel analytical dashboard.</p>
-                        <p><strong>PlantGuard AI:</strong> Leaf disease detection using Deep Learning & Streamlit on PlantVillage dataset.</p>
-                        <p><strong>Smart Waste Classifier:</strong> MobileNet computer vision classifier with 87.52% validation accuracy.</p>
-                        <p><strong>Medical Image Diagnostics:</strong> EfficientNetB0 chest X-ray classification application.</p>
-                    </div>
-                    <div class="sheet-section">
-                        <h3>INTERNSHIP EXPERIENCE</h3>
-                        <p><strong>Thiranex (Data/AI Intern):</strong> Data Cleaning, EDA, Visualization, Disease Prediction & Credit Scoring models.</p>
-                        <p><strong>InternPe (Python Intern):</strong> Object-oriented applications, game development & algorithmic systems.</p>
-                    </div>
-                </div>
+            <div class="certificate-card">
+                <i class="fas fa-cloud"></i>
+                <h3>Oracle Cloud Infrastructure</h3>
+                <p>OCI Cloud Foundations</p>
             </div>
+
+            <div class="certificate-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>NPTEL</h3>
+                <p>Internet of Things – Silver + Elite</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fas fa-robot"></i>
+                <h3>Generative AI</h3>
+                <p>FutureSkills / NASSCOM GenAI Literacy</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fab fa-python"></i>
+                <h3>Python Programming</h3>
+                <p>Infosys Springboard</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fas fa-brain"></i>
+                <h3>Artificial Intelligence</h3>
+                <p>IBM SkillsBuild AI</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fas fa-code"></i>
+                <h3>Python for Data Science</h3>
+                <p>NPTEL</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fas fa-database"></i>
+                <h3>AI Agents</h3>
+                <p>TCS – AI Agents via Agent Tools</p>
+            </div>
+
         </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Get In Touch</span>
-                <h2 class="section-title">Contact Me</h2>
-                <p class="section-desc">Feel free to reach out for Data Analytics, AI/ML opportunities, internships, or project collaborations.</p>
+    </div>
+
+</section>
+
+
+<!-- ================= EDUCATION SECTION ================= -->
+
+<section class="education section" id="education">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">Academic Background</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="education-card">
+
+            <div class="education-icon">
+                <i class="fas fa-university"></i>
             </div>
 
-            <div class="contact-grid">
-                <div class="contact-info-col">
-                    <div class="contact-info-card">
-                        <div class="contact-icon">📍</div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Thiruvallur, Tamil Nadu, India</p>
-                        </div>
-                    </div>
-                    <div class="contact-info-card">
-                        <div class="contact-icon">🎓</div>
-                        <div>
-                            <h4>Institution</h4>
-                            <p>Prathyusha Engineering College</p>
-                            <span class="info-sub">Dept. of Artificial Intelligence & Data Science</span>
-                        </div>
-                    </div>
-                    <div class="contact-info-card">
-                        <div class="contact-icon">🔗</div>
-                        <div>
-                            <h4>Connect Online</h4>
-                            <div class="social-links-row">
-                                <a href="https://github.com/abhinayakuchi-source" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub Profile">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                                    <span>GitHub</span>
-                                </a>
-                                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn Profile">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                                    <span>LinkedIn</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+            <div class="education-details">
+
+                <h3>Bachelor of Technology</h3>
+
+                <h4>Artificial Intelligence & Data Science</h4>
+
+                <p>Prathyusha Engineering College</p>
+
+                <span>2024 – 2028</span>
+
+                <div class="education-score">
+                    <strong>CGPA: 9.3</strong>
                 </div>
 
-                <div class="contact-form-col">
-                    <form class="contact-form" id="contact-form">
-                        <div class="form-group">
-                            <label for="contact-name">Your Name</label>
-                            <input type="text" id="contact-name" name="name" required placeholder="e.g. John Doe">
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-email">Email Address</label>
-                            <input type="email" id="contact-email" name="email" required placeholder="e.g. john@example.com">
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-subject">Subject</label>
-                            <input type="text" id="contact-subject" name="subject" required placeholder="e.g. Data Analyst Opportunity / Project Collaboration">
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-message">Message</label>
-                            <textarea id="contact-message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">
-                            <span>Send Message</span>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                        </button>
-                        <div id="form-status" class="form-status"></div>
-                    </form>
+            </div>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <div class="education-icon">
+                <i class="fas fa-school"></i>
+            </div>
+
+            <div class="education-details">
+
+                <h3>Intermediate</h3>
+
+                <p>Narayana Junior College, Nellore</p>
+
+                <span>980 / 1000</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <div class="education-icon">
+                <i class="fas fa-book"></i>
+            </div>
+
+            <div class="education-details">
+
+                <h3>Secondary School Certificate</h3>
+
+                <p>Don Bosco English Medium School, Kaluvai</p>
+
+                <span>573 / 600</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RESUME SECTION ================= -->
+
+<section class="resume section" id="resume">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">My Profile</p>
+            <h2>My <span>Resume</span></h2>
+        </div>
+
+        <div class="resume-content">
+
+            <i class="fas fa-file-pdf"></i>
+
+            <h3>Interested in My Profile?</h3>
+
+            <p>
+                You can view or save a PDF version of my resume.
+            </p>
+
+            <div class="resume-buttons">
+
+                <button class="btn btn-primary" id="print-resume-btn">
+                    <i class="fas fa-download"></i>
+                    Print / Save as PDF
+                </button>
+
+            </div>
+
+            <p class="resume-note">
+                This button opens your browser's print dialog.
+                Choose "Save as PDF" to create a PDF file.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact section" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-subtitle">Let's Talk</p>
+            <h2>Contact <span>Me</span></h2>
+            <p class="section-description">
+                Have an opportunity, collaboration, or project idea?
+                Feel free to reach out.
+            </p>
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <div class="contact-info">
+
+                <h3>Let's Connect</h3>
+
+                <p>
+                    I am open to learning opportunities, internships,
+                    collaborations, and discussions related to
+                    data analytics and technology.
+                </p>
+
+
+                <div class="contact-info-item">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:abhinayakuchi@gmail.com">
+                            abhinayakuchi@gmail.com
+                        </a>
+                    </div>
+
                 </div>
+
+
+                <div class="contact-info-item">
+
+                    <i class="fab fa-github"></i>
+
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/abhinayakuchi-source"
+                           target="_blank" rel="noopener noreferrer">
+                            github.com/abhinayakuchi-source
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-info-item">
+
+                    <i class="fab fa-linkedin"></i>
+
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337"
+                           target="_blank" rel="noopener noreferrer">
+                            Connect on LinkedIn
+                        </a>
+                    </div>
+
+                </div>
+
             </div>
+
+
+            <form class="contact-form" id="contact-form">
+
+                <div class="form-group">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Your Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter subject"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+
+                    Send Message
+
+                    <i class="fas fa-paper-plane"></i>
+
+                </button>
+
+
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+            </form>
+
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-container">
-            <div class="footer-left">
-                <span class="footer-logo">Kuchi Abhinaya</span>
-                <p>B.Tech Artificial Intelligence & Data Science | Prathyusha Engineering College</p>
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <a href="#home" class="logo">
+                Abhinaya<span>.</span>
+            </a>
+
+            <p>
+                Building skills, exploring data, and creating meaningful solutions.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/abhinayakuchi-source"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:abhinayakuchi@gmail.com"
+                   aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
             </div>
-            <div class="footer-right">
-                <p>© <span id="current-year"></span> Kuchi Abhinaya. All Rights Reserved.</p>
-            </div>
+
+            <p class="copyright">
+                &copy; <span id="current-year"></span> Kuchi Abhinaya.
+                All Rights Reserved.
+            </p>
+
         </div>
-    </footer>
 
-    <!-- Back to top button -->
-    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
-    </button>
+    </div>
 
-    <script src="script.js"></script>
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
 </body>
 </html>
