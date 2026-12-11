@@ -1,129 +1,183 @@
-/**
- * JavaScript for Kuchi Abhinaya - Professional Portfolio Website
- * Handles navigation, mobile menu, project category filtering, form feedback, 
- * smooth scrolling, and dynamic resume PDF generation / print triggers.
- */
-
-document.addEventListener('DOMContentLoaded', () => {
-
-    // 1. Current Year in Footer
-    const yearElem = document.getElementById('current-year');
+document.addEventListener("DOMContentLoaded", () => {
+    // Current year
+    const yearElem = document.getElementById("current-year");
     if (yearElem) {
         yearElem.textContent = new Date().getFullYear();
     }
 
-    // 2. Sticky Navbar Blur Effect on Scroll
-    const header = document.getElementById('header');
-    const backToTopBtn = document.getElementById('back-to-top');
+    // Navbar and back-to-top elements
+    const header = document.getElementById("header");
+    const backToTopBtn = document.getElementById("back-to-top");
 
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 40) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
+    // Scroll effects
+    function handleScroll() {
+        if (header) {
+            header.classList.toggle("scrolled", window.scrollY > 40);
         }
 
-        // Show/hide Back to Top button
-        if (window.scrollY > 400) {
-            backToTopBtn.classList.add('visible');
-        } else {
-            backToTopBtn.classList.remove('visible');
+        if (backToTopBtn) {
+            backToTopBtn.classList.toggle("visible", window.scrollY > 400);
         }
-    });
+    }
 
-    // 3. Mobile Navigation Menu Toggle
-    const navToggle = document.getElementById('nav-toggle');
-    const navMenu = document.getElementById('nav-menu');
-    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+
+    // Mobile navigation
+    const navToggle = document.getElementById("nav-toggle");
+    const navMenu = document.getElementById("nav-menu");
+    const navLinks = document.querySelectorAll(".nav-link");
 
     if (navToggle && navMenu) {
-        navToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
+        navToggle.setAttribute("aria-expanded", "false");
+
+        navToggle.addEventListener("click", () => {
+            const isOpen = navMenu.classList.toggle("active");
+            navToggle.setAttribute("aria-expanded", String(isOpen));
         });
 
-        // Close mobile nav when clicking a link
         navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                navMenu.classList.remove('active');
+            link.addEventListener("click", () => {
+                navMenu.classList.remove("active");
+                navToggle.setAttribute("aria-expanded", "false");
             });
         });
-    }
 
-    // 4. Back to Top Smooth Scroll
-    if (backToTopBtn) {
-        backToTopBtn.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-    }
-
-    // 5. Project Filtering by Category
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            // Remove active class from all filter buttons
-            filterButtons.forEach(btn => btn.classList.remove('active'));
-            // Add active class to clicked button
-            button.classList.add('active');
-
-            const selectedFilter = button.getAttribute('data-filter');
-
-            projectCards.forEach(card => {
-                const cardCategories = card.getAttribute('data-category') || '';
-                
-                if (selectedFilter === 'all' || cardCategories.includes(selectedFilter)) {
-                    card.classList.remove('hide');
-                } else {
-                    card.classList.add('hide');
-                }
-            });
-        });
-    });
-
-    // 6. Contact Form Submission (Interactive Feedback)
-    const contactForm = document.getElementById('contact-form');
-    const formStatus = document.getElementById('form-status');
-
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-
-            const name = document.getElementById('contact-name').value.trim();
-            const email = document.getElementById('contact-email').value.trim();
-            const subject = document.getElementById('contact-subject').value.trim();
-            const message = document.getElementById('contact-message').value.trim();
-
-            if (name && email && message) {
-                formStatus.className = 'form-status success';
-                formStatus.textContent = `Thank you, ${name}! Your message has been prepared. Feel free to connect via LinkedIn/GitHub as well.`;
-                contactForm.reset();
-
-                setTimeout(() => {
-                    formStatus.textContent = '';
-                }, 6000);
+        document.addEventListener("click", event => {
+            if (
+                navMenu.classList.contains("active") &&
+                !navMenu.contains(event.target) &&
+                !navToggle.contains(event.target)
+            ) {
+                navMenu.classList.remove("active");
+                navToggle.setAttribute("aria-expanded", "false");
             }
         });
     }
 
-    // 7. Resume Download & Print Functionality
-    const downloadResumeBtn = document.getElementById('download-resume-btn');
-    const printResumeBtn = document.getElementById('print-resume-btn');
-
-    // Trigger Print (Which lets user Save as PDF natively with clean formatting)
-    if (downloadResumeBtn) {
-        downloadResumeBtn.addEventListener('click', () => {
-            window.print();
+    // Back to top
+    if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
         });
+    }
+
+    // Project category filtering
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+                btn.setAttribute("aria-pressed", "false");
+            });
+
+            button.classList.add("active");
+            button.setAttribute("aria-pressed", "true");
+
+            const selectedFilter = button.dataset.filter;
+
+            projectCards.forEach(card => {
+                const categories = (card.dataset.category || "").split(/\s+/);
+                const shouldShow =
+                    selectedFilter === "all" ||
+                    categories.includes(selectedFilter);
+
+                card.classList.toggle("hide", !shouldShow);
+            });
+        });
+    });
+
+    // Contact form - FormSubmit AJAX
+    const contactForm = document.getElementById("contact-form");
+    const formStatus = document.getElementById("form-status");
+
+    if (contactForm && formStatus) {
+        contactForm.addEventListener("submit", async event => {
+            event.preventDefault();
+
+            if (!contactForm.reportValidity()) return;
+
+            const submitButton = contactForm.querySelector(
+                'button[type="submit"]'
+            );
+
+            const originalButtonHTML = submitButton
+                ? submitButton.innerHTML
+                : "";
+
+            const formData = new FormData(contactForm);
+
+            const payload = {
+                name: formData.get("name"),
+                email: formData.get("email"),
+                subject: formData.get("subject"),
+                message: formData.get("message"),
+                _subject: `Portfolio Contact: ${formData.get("subject")}`,
+                _template: "table"
+            };
+
+            formStatus.className = "form-status";
+            formStatus.textContent = "Sending your message...";
+
+            if (submitButton) {
+                submitButton.disabled = true;
+                submitButton.textContent = "Sending...";
+            }
+
+            try {
+                const response = await fetch(
+                    "https://formsubmit.co/ajax/abhinayakuchi@gmail.com",
+                    {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json",
+                            "Accept": "application/json"
+                        },
+                        body: JSON.stringify(payload)
+                    }
+                );
+
+                const result = await response.json();
+
+                if (!response.ok || result.success === false) {
+                    throw new Error(result.message || "Unable to send message.");
+                }
+
+                formStatus.className = "form-status success";
+                formStatus.textContent =
+                    "Thank you! Your message has been sent successfully.";
+
+                contactForm.reset();
+            } catch (error) {
+                console.error("Contact form error:", error);
+
+                formStatus.className = "form-status error";
+                formStatus.textContent =
+                    "Sorry, your message could not be sent. Please try again or email abhinayakuchi@gmail.com directly.";
+            } finally {
+                if (submitButton) {
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = originalButtonHTML;
+                }
+            }
+        });
+    }
+
+    // Resume print / save as PDF
+    const downloadResumeBtn = document.getElementById("download-resume-btn");
+    const printResumeBtn = document.getElementById("print-resume-btn");
+
+    function printResume() {
+        window.print();
+    }
+
+    if (downloadResumeBtn) {
+        downloadResumeBtn.addEventListener("click", printResume);
     }
 
     if (printResumeBtn) {
-        printResumeBtn.addEventListener('click', () => {
-            window.print();
-        });
+        printResumeBtn.addEventListener("click", printResume);
     }
-
 });
