@@ -1,54 +1,107 @@
-# Abhinaya Kuchi · Portfolio
+# Abhinaya Kuchi | Data Analytics, AI & Data Science Portfolio
 
-This static portfolio includes project previews, certificates, a résumé and a contact form. It runs without npm or a build step.
+A responsive static portfolio for Abhinaya Kuchi, a B.Tech AI and Data Science student at Prathyusha Engineering College (2024–2028).
 
-## Preview on Windows
+## Portfolio sections
 
-1. Extract the entire ZIP into a fresh folder outside your old repository.
-2. Open the folder containing index.html in VS Code. Keep all folders and fonts together.
-3. Install Live Server by Ritwick Dey in Extensions. Right-click index.html and choose Open with Live Server.
-4. Alternatively, if Python is installed, run `py -m http.server 5500` in this folder and open http://localhost:5500/ in your browser.
-5. Check your photo, résumé, project links and certificates before making them public.
+- Home with original professional photo and downloadable résumé
+- About, vision, goal, innovation and passion
+- Technical skills and coding profiles
+- Learning roadmap
+- Internships and training, including She Builds, InternPe and VirtualWorksLab
+- Eleven project case studies with available screenshots, GitHub links and live demos
+- Interactive retail analytics lab with KPI cards, region/category filters, monthly and category charts, a data table and filtered CSV export
+- Education, achievements and certifications
+- Contact form using the existing Formspree endpoint
+- Light/dark theme and a local portfolio question-and-answer assistant
 
-## Publish once
+### Projects
 
-Create an empty public repository called portfolio-v2 at https://github.com/new. Leave README, license and .gitignore unchecked. If your username or repository differs, use the HTTPS URL shown by GitHub instead. Install Git from https://git-scm.com/downloads if needed, then restart VS Code.
+1. Blinkit Sales Analytics Dashboard
+2. Student Performance Analytics Dashboard
+3. Student Placement Tracker (PlaceTrack)
+4. Cloud-Based Personal Carbon Footprint Tracker
+5. TaskFlow – Task Management System
+6. MediTrack – Intelligent Medicine Reminder & Tracking System
+7. FinTrack – Personal Finance Tracker
+8. SmartCart – React E-Commerce Website
+9. Calculator Application
+10. Snake Game
+11. Real-Time Retail & E-Commerce Intelligence Platform
 
-Open Terminal → New Terminal in the folder containing index.html and run each line separately.
+Projects retain existing source details, links and available images. The retail intelligence project is included from the latest résumé. The workflow diagrams summarize the project descriptions; they are not independently verified infrastructure diagrams. The résumé PDF and original photograph are unchanged.
+
+## Preview locally in VS Code
+
+1. Extract all files.
+2. Open the folder containing index.html in VS Code.
+3. Install the Live Server extension if it is not installed.
+4. Right-click index.html and select Open with Live Server.
+5. Explore projects, the lab, the assistant, theme switching and résumé download.
+
+No npm installation, build step, environment variables or API keys are needed.
+
+## Update the existing GitHub Pages repository (recommended)
+
+Keep your existing repository — especially its hidden .git folder — and use its current deployment settings.
+
+1. In your current working VS Code repository, verify the folder with `git rev-parse --show-toplevel` and `git remote -v`.
+2. Extract this ZIP into a separate temporary folder.
+3. Copy **all files and folders inside the extracted folder** into your existing local portfolio project folder. Accept replacement of matching files. Keep the .git folder and any unrelated files. The new extras.js file must be included.
+4. Test the updated page with Live Server.
+5. In the existing project terminal, run:
+
+```sh
+git status
+git add .
+git commit -m "Enhance portfolio with analytics lab and project case studies"
+git push
+```
+
+The existing GitHub Pages URL stays the same. Wait for the Pages deployment in GitHub Actions, then refresh your site with Ctrl+F5.
+
+If the push is rejected because the remote has new commits, inspect those commits before merging or overwriting. No force push is needed for a normal update.
+
+## Fresh GitHub repository (only if you need one)
+
+Create an empty public repository, then execute the following in the extracted folder, using the HTTPS URL of your new repository.
 
 ```sh
 git init
 git add .
-git commit -m "Publish Abhinaya portfolio"
+git commit -m "Publish portfolio"
 git branch -M main
-git remote add origin https://github.com/abhinayakuchi-source/portfolio-v2.git
+git remote add origin YOUR_REPOSITORY_HTTPS_URL
 git push -u origin main
 ```
 
-Sign in to GitHub if prompted. If Git asks for your identity, set git config user.name and git config user.email to your preferred Git author details and repeat the commit before continuing.
+In repository Settings → Pages, select Deploy from a branch → main → /(root), then save. The published URL will be shown after deployment.
 
-In the new repository, choose Settings → Pages → Deploy from a branch → main → /(root) → Save. Wait for deployment and select Visit site. If you see a 404, check Actions for the Pages build and confirm index.html is directly visible in the repository root.
+## Contact form
 
-## Verify the form
+The existing endpoint is https://formspree.io/f/mrpkogej. No change to the Formspree account is necessary. Verify that notifications go to abhinayakuchi@gmail.com. A successful submission confirms acceptance by Formspree; confirm mailbox delivery separately. Your visitors can use the email app option if an online submission fails.
 
-The form uses https://formspree.io/f/mrpkogej. Sign in to Formspree and confirm that this form has abhinayakuchi@gmail.com configured to receive notifications. Submit a test from the published site, verify its entry in the Formspree Submissions tab and check your Gmail inbox and Spam. A success notice indicates the service accepted the message. Inbox delivery must be verified separately.
+## Interactive features
 
-If an error occurs, the form preserves entered values. Confirm the endpoint, verified account, sending limits and notification settings in Formspree. Use email app opens a draft that visitors must send themselves.
+The Analytics Lab uses 96 synthetic retail records. It is an interactive demonstration independent of the real project datasets. The displayed KPIs and chart values are calculated from the selected records, and CSV export uses the same filtered rows.
 
-Formspree processes the sender’s details and message. Never put a Gmail password or a private API key in this project.
+Ask Abhinaya is a local curated Q&A assistant (rule-based, not an LLM or RAG service). It answers questions about this portfolio and links to relevant project, skill and résumé information. It does not transmit chat messages to a remote AI service.
 
-## Update an existing repository
+Theme choice is stored in the visitor's browser. No visitor tracking or external AI API is configured.
 
-If the portfolio is already published, copy the new index.html, contact.js and style.css into the folder that contains your existing Git repository. Replace the same three files, then run the update commands below. Keep all other files and the .git directory. The full ZIP is also suitable for a fresh installation.
+## File structure and maintenance
 
-## Update later
+- index.html — entry point, metadata and contact form markup
+- style.css — responsive design, theme overrides and new feature styles
+- portfolio.js — original compiled React bundle with project and content updates
+- extras.js — readable analytics, learning, vision, theme and Q&A functionality
+- contact.js — Formspree submission, validation and status messages
+- abhinaya.webp — original photograph
+- Abhinaya-Kuchi-Resume.pdf — uploaded résumé
+- projects/ and certificates/ — existing media
+- font*.woff2, ak.svg — local fonts and brand mark
+- .nojekyll — GitHub Pages static-file publishing
 
-Edit the form in index.html, its behavior in contact.js and styling in style.css. The existing React application in portfolio.js is a compiled bundle. Keep a backup before changing it. To replace the résumé, use the same PDF filename. Keep all asset names case-sensitive.
+## Verification
 
-```sh
-git add .
-git commit -m "Update portfolio"
-git push
-```
-
-After confirming the new URL and delivery, update any links on LinkedIn and your résumé. Keep an old repository backup before deleting anything.
+The bundle was evaluated in Node with a mocked browser environment and the initial React component tree was checked. Project records, sample analytics calculations, filters, CSV export and representative assistant responses were tested. The contact code and endpoint from the working portfolio are unchanged. Verify actual visual layout, project destinations and live email delivery on your browser before final sharing.
