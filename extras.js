@@ -29,25 +29,25 @@
   const projectKeys = ['blinkit','student performance','placement','carbon','taskflow','meditrack','fintrack','smartcart','calculator','snake','retail'];
   function answer(question, projects) {
     const q = normalize(question);
-    if (!q) return { text: 'Ask me about skills, projects, education, availability or rÃ©sumÃ©.' };
+    if (!q) return { text: 'Ask me about skills, projects, education, availability or résumé.' };
     const aliases = [['blinkit','grocery sales'],['student performance','student marks','student analytics'],['placement','placetrack'],['carbon','carbontrack','emissions'],['taskflow','task management'],['meditrack','medicine','medical reminder'],['fintrack','finance tracker'],['smartcart','kartly','storefront'],['calculator'],['snake','pygame'],['retail','e commerce intelligence']];
     const index = aliases.findIndex(list => list.some(key => q.includes(key)));
     if (index >= 0) {
       const p = projects.find(p => normalize(p.title).includes(projectKeys[index]));
       if (p) return { text: p.title + ': ' + p.description + ' Technologies: ' + p.tech.join(', ') + '. ' + p.contribution, href: p.url, link: 'View project repository' };
     }
-    if (/resume|cv|curriculum/.test(q)) return { text: 'Download Abhinayaâ€™s latest rÃ©sumÃ©, including education, analytics skills and selected projects.', href: 'Abhinayaresume1.pdf', link: 'Download rÃ©sumÃ©', download: true };
-    if (/training|experience|she builds|team everest|internpe|virtualworkslab/.test(q)) return {text:'Abhinaya has shared Data Analytics experience at VirtualWorksLab, a Python programming project for InternPe and Team Everestâ€™s She Builds project-based training, including the MediTrack capstone.',href:'#training',link:'Training and experience'};
+    if (/resume|cv|curriculum/.test(q)) return { text: 'Download Abhinaya’s latest résumé, including education, analytics skills and selected projects.', href: 'Abhinayaresume1.pdf', link: 'Download résumé', download: true };
+    if (/training|experience|she builds|team everest|internpe|virtualworkslab/.test(q)) return {text:'Abhinaya has shared Data Analytics experience at VirtualWorksLab, a Python programming project for InternPe and Team Everest’s She Builds project-based training, including the MediTrack capstone.',href:'#training',link:'Training and experience'};
     if (/intern|hire|job|available|availability|opportunit/.test(q)) return { text: 'Abhinaya is seeking opportunities to apply her skills in data analytics, data science and AI. Use the contact form to discuss internships or relevant roles.', href:'#contact',link:'Get in touch' };
     if (/skill|technolog|python|sql|power bi|excel|machine learning|tools/.test(q)) return { text: 'Core analytics skills include Python, SQL, Power BI, DAX, Power Query, Excel, data cleaning, preprocessing and exploratory analysis. She also works with PostgreSQL, MongoDB, Git and web development, and is building knowledge of ML and generative AI.',href:'#skills',link:'Explore skills' };
-    if (/educat|degree|college|graduat|student|b tech/.test(q)) return { text: 'Abhinaya is pursuing B.Tech in Artificial Intelligence and Data Science at Prathyusha Engineering College (2024â€“2028).',href:'#education',link:'Education' };
+    if (/educat|degree|college|graduat|student|b tech/.test(q)) return { text: 'Abhinaya is pursuing B.Tech in Artificial Intelligence and Data Science at Prathyusha Engineering College (2024–2028).',href:'#education',link:'Education' };
     if (/goal|passion|innovat|aspir|career/.test(q)) return { text: 'Her goal is to grow as a data analyst and AI professional, developing practical solutions and communicating meaningful insights. She is passionate about analytics, dashboards and intelligent systems.',href:'#vision',link:'Vision and aspirations' };
     if (/certif|achievement|award/.test(q)) return {text:'The portfolio includes NPTEL Python for Data Science, Excel analytics, Oracle Cloud Foundations, other certificates and achievements.',href:'#certifications',link:'View certifications'};
     if (/learn|roadmap|rag|genai|mlops/.test(q)) return {text:'Learning priorities include advanced Python, SQL, Power BI, machine learning, generative AI, RAG, MLOps and big data. These are learning goals, with progress tracked through practice.',href:'#learning',link:'Learning roadmap'};
     if (/github|linkedin|contact|email/.test(q)) return {text:'Reach Abhinaya at abhinayakuchi@gmail.com or use the contact form. Her GitHub profile is abhinayakuchi-source.',href:'#contact',link:'Contact'};
     if (/blog|article|writing/.test(q)) return {text:'The technical blog includes practical articles about the Blinkit dashboard, Python data cleaning, SQL for analytics, RAG and the MediTrack capstone.',href:'#blog',link:'Read the technical blog'};
     if (/project|portfolio|built|work/.test(q)) return {text:'Explore '+projects.length+' projects, including '+projects.map(p=>p.title).join(', ')+'.',href:'#projects',link:'All projects'};
-    return { text: 'I can answer questions about the information in this portfolio. Try â€œskillsâ€, â€œMediTrackâ€, â€œretail projectâ€, â€œinternshipâ€, â€œeducationâ€ or â€œrÃ©sumÃ©â€.' };
+    return { text: 'I can answer questions about the information in this portfolio. Try “skills”, “MediTrack”, “retail project”, “internship”, “education” or “résumé”.' };
   }
 
   window.PortfolioData = { sampleSales, summarize, toCSV, answer };
@@ -107,7 +107,7 @@
       return section('lab','Interactive','Analytics Lab',h(React.Fragment,null,
         h('p',{className:'extra-intro'},'Explore a sample retail dataset to see how filters change KPIs, trends and category performance. This demonstration uses synthetic data and is separate from my original project dashboards.'),
         h('div',{className:'card lab-card'},
-          h('div',{className:'lab-top'},h('div',null,h('span',{className:'domain'},'Retail performance Â· Janâ€“Jun'),h('h3',null,'Sales overview')),h('span',{className:'extra-tag'},'Sample dataset')),
+          h('div',{className:'lab-top'},h('div',null,h('span',{className:'domain'},'Retail performance · Jan–Jun'),h('h3',null,'Sales overview')),h('span',{className:'extra-tag'},'Sample dataset')),
           h('div',{className:'lab-controls'},select('Region',region,setRegion,regions),select('Category',category,setCategory,categories),
             h('button',{className:'lab-secondary',onClick:()=>{setRegion('All');setCategory('All')}},'Reset filters'),
             h('button',{className:'button primary lab-download',onClick:exportCsv},'Download CSV')),
@@ -119,13 +119,13 @@
     function ThemeToggle() {
       const [light,setLight]=React.useState(()=>{try{return localStorage.getItem('abhinaya-theme')==='light'}catch{return false}});
       React.useEffect(()=>{document.documentElement.dataset.theme=light?'light':'dark';try{localStorage.setItem('abhinaya-theme',light?'light':'dark')}catch{}},[light]);
-      return h('button',{type:'button',className:'theme-toggle',title:light?'Switch to dark mode':'Switch to light mode','aria-label':light?'Switch to dark mode':'Switch to light mode','aria-pressed':light,onClick:()=>setLight(v=>!v)},h('span',{'aria-hidden':true},light?'â˜¾':'â˜€'));
+      return h('button',{type:'button',className:'theme-toggle',title:light?'Switch to dark mode':'Switch to light mode','aria-label':light?'Switch to dark mode':'Switch to light mode','aria-pressed':light,onClick:()=>setLight(v=>!v)},h('span',{'aria-hidden':true},light?'☾':'☀'));
     }
     function Assistant() {
       const [open,setOpen]=React.useState(false),[input,setInput]=React.useState('');
-      const [messages,setMessages]=React.useState([{role:'assistant',text:'Hi! Explore Abhinayaâ€™s projects, skills, rÃ©sumÃ© and goals. What would you like to know?'}]);
+      const [messages,setMessages]=React.useState([{role:'assistant',text:'Hi! Explore Abhinaya’s projects, skills, résumé and goals. What would you like to know?'}]);
       const field=React.useRef(null), toggle=React.useRef(null), log=React.useRef(null);
-      const suggestions=['Technical skills','MediTrack project','Retail project','Internship availability','Download rÃ©sumÃ©'];
+      const suggestions=['Technical skills','MediTrack project','Retail project','Internship availability','Download résumé'];
       function send(value){
         const q=value.trim();if(!q)return;
         setMessages(old=>[...old,{role:'user',text:q},{role:'assistant',...answer(q,projects)}].slice(-30));setInput('');
@@ -134,12 +134,12 @@
       React.useEffect(()=>{if(open)field.current?.focus()},[open]);
       React.useEffect(()=>{if(log.current)log.current.scrollTop=log.current.scrollHeight},[messages,open]);
       return h('aside',{className:'portfolio-assistant','aria-label':'Portfolio assistant'},open&&h('div',{id:'assistant-panel',className:'assistant-panel',role:'region','aria-labelledby':'assistant-title',onKeyDown:e=>{if(e.key==='Escape')close()}},
-        h('div',{className:'assistant-header'},h('div',null,h('h2',{id:'assistant-title'},'Ask Abhinaya'),h('small',null,'Local portfolio Q&A')),h('button',{className:'assistant-close',onClick:close,'aria-label':'Close assistant'},'Ã—')),
+        h('div',{className:'assistant-header'},h('div',null,h('h2',{id:'assistant-title'},'Ask Abhinaya'),h('small',null,'Local portfolio Q&A')),h('button',{className:'assistant-close',onClick:close,'aria-label':'Close assistant'},'×')),
         h('div',{className:'assistant-log',ref:log,role:'log','aria-live':'polite'},messages.map((message,i)=>h('div',{className:'assistant-message '+message.role,key:i},h('small',null,message.role==='user'?'You':'Portfolio assistant'),h('p',null,message.text),message.href&&h('a',{href:message.href,download:message.download||undefined,target:message.href.startsWith('https:')?'_blank':undefined,rel:'noopener noreferrer',onClick:()=>{if(message.href.startsWith('#'))close()}},message.link)))),
         h('div',{className:'assistant-suggestions','aria-label':'Suggested questions'},suggestions.map(q=>h('button',{key:q,onClick:()=>send(q)},q))),
-        h('form',{className:'assistant-form',onSubmit:e=>{e.preventDefault();send(input)}},h('input',{ref:field,value:input,onChange:e=>setInput(e.target.value),maxLength:240,'aria-label':'Ask a portfolio question',placeholder:'Ask about my workâ€¦',required:true}),h('button',{className:'button primary',type:'submit',disabled:!input.trim(),'aria-label':'Send question'},'Send')),
+        h('form',{className:'assistant-form',onSubmit:e=>{e.preventDefault();send(input)}},h('input',{ref:field,value:input,onChange:e=>setInput(e.target.value),maxLength:240,'aria-label':'Ask a portfolio question',placeholder:'Ask about my work…',required:true}),h('button',{className:'button primary',type:'submit',disabled:!input.trim(),'aria-label':'Send question'},'Send')),
         h('p',{className:'assistant-disclosure'},'Uses curated portfolio answers. No live AI service or personal data collection.')),
-        h('button',{ref:toggle,className:'assistant-toggle button primary',onClick:()=>open?close():setOpen(true),'aria-expanded':open,'aria-controls':open?'assistant-panel':undefined},h('span',{'aria-hidden':true},'âœ¦'),open?'Close assistant':'Ask Abhinaya'));
+        h('button',{ref:toggle,className:'assistant-toggle button primary',onClick:()=>open?close():setOpen(true),'aria-expanded':open,'aria-controls':open?'assistant-panel':undefined},h('span',{'aria-hidden':true},'✦'),open?'Close assistant':'Ask Abhinaya'));
     }
     return {Vision,Learning,TrainingExperience,AnalyticsLab,ThemeToggle,Assistant};
   };
