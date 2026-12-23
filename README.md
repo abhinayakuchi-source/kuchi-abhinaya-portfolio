@@ -1,4 +1,4 @@
-﻿# Abhinaya Kuchi | Data Analytics, AI & Data Science Portfolio
+# Abhinaya Kuchi | Data Analytics, AI & Data Science Portfolio
 
 A responsive static portfolio for Abhinaya Kuchi, a B.Tech AI and Data Science student at Prathyusha Engineering College (2024–2028).
 
@@ -117,15 +117,15 @@ The five articles live in blog/. Each has an individual static reading page, ori
 
 ## Visitor analytics setup (Google Analytics 4)
 
-Analytics is disabled in this package until you configure your own measurement ID. No fake statistics or third-party credentials are included. A live report is available privately in your Google Analytics account after opted-in traffic starts arriving.
+Analytics is configured with the Web stream Measurement ID G-PCGDXW6Z93. The Google tag is loaded only after a visitor allows analytics. No fake statistics or third-party credentials are included. A live report is available privately in your Google Analytics account after opted-in traffic starts arriving.
 
 1. Sign in at https://analytics.google.com/ with your Gmail account.
-2. In Admin, create an Analytics account/property for your portfolio if needed. Choose Web as the data stream type. Set the Website URL to your live GitHub Pages URL (for example, https://abhinayakuchi-source.github.io/portfolio-v2/) and name the stream Abhinaya Portfolio.
+2. In Admin, create an Analytics account/property for your portfolio if needed. Choose Web as the data stream type. Set the Website URL to your live GitHub Pages URL (for example, https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/) and name the stream Abhinaya Portfolio.
 3. Open the Web data stream, and copy its Measurement ID beginning with G-. Before publishing, turn off Enhanced measurement in the Web stream so it does not duplicate the manually tracked events or collect additional automatic interaction events.
-4. Open analytics-config.js in VS Code and paste the ID between the existing quotes. Save. Example format only:
+4. The supplied analytics-config.js already contains your Measurement ID. You only need to change it if you move to another Web stream. Current value:
 
 ```js
-window.PORTFOLIO_GA_MEASUREMENT_ID = "G-..."; // replace with your actual ID
+window.PORTFOLIO_GA_MEASUREMENT_ID = "G-PCGDXW6Z93";
 ```
 
 5. Commit/push the updated file with the rest of the portfolio. No Google account password, API secret or credentials belong in your repository.
@@ -133,4 +133,3 @@ window.PORTFOLIO_GA_MEASUREMENT_ID = "G-..."; // replace with your actual ID
 7. Look for manual events resume_download, project_link_click, blog_article_open and lab_csv_download. Counts include consenting visitors whose browsers permit analytics, so they may differ from total actual activity. A click indicates intent to download/open rather than a verified completed operation.
 
 Analytics is optional. No Google script loads until a visitor allows analytics. Visitors can reopen Privacy & analytics in the footer to decline future analytics. Contact form field contents and Q&A input are not manually collected by this integration. Data collection is limited to page visits and the named interaction events. Configuration and live traffic have to be verified in your own GA4 account. The privacy controls are implementation features; confirm that your published site's privacy notice and account configuration meet your applicable obligations.
-

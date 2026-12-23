@@ -1,4 +1,4 @@
-﻿/* New portfolio features. No backend, API key or third-party JS library required. */
+/* New portfolio features. No backend, API key or third-party JS library required. */
 (function () {
   'use strict';
   // Deliberately synthetic, deterministic data for the interactive analytics demonstration.
@@ -144,4 +144,3 @@
     return {Vision,Learning,TrainingExperience,AnalyticsLab,ThemeToggle,Assistant};
   };
 })();
-

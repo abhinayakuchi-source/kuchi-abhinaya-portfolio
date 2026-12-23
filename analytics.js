@@ -1,4 +1,4 @@
-﻿// Consent-controlled, owner-only GA4 analytics. No form contents are collected.
+// Consent-controlled, owner-only GA4 analytics. No form contents are collected.
 (function () {
   'use strict';
   const id = String(window.PORTFOLIO_GA_MEASUREMENT_ID || '').trim().toUpperCase();
@@ -90,4 +90,3 @@
   if(configured && preference==='allow')start();
   else if(configured && preference!=='decline')panel();
 })();
-
