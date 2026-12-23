@@ -45,6 +45,7 @@
     if (/certif|achievement|award/.test(q)) return {text:'The portfolio includes NPTEL Python for Data Science, Excel analytics, Oracle Cloud Foundations, other certificates and achievements.',href:'#certifications',link:'View certifications'};
     if (/learn|roadmap|rag|genai|mlops/.test(q)) return {text:'Learning priorities include advanced Python, SQL, Power BI, machine learning, generative AI, RAG, MLOps and big data. These are learning goals, with progress tracked through practice.',href:'#learning',link:'Learning roadmap'};
     if (/github|linkedin|contact|email/.test(q)) return {text:'Reach Abhinaya at abhinayakuchi@gmail.com or use the contact form. Her GitHub profile is abhinayakuchi-source.',href:'#contact',link:'Contact'};
+    if (/blog|article|writing/.test(q)) return {text:'The technical blog includes practical articles about the Blinkit dashboard, Python data cleaning, SQL for analytics, RAG and the MediTrack capstone.',href:'#blog',link:'Read the technical blog'};
     if (/project|portfolio|built|work/.test(q)) return {text:'Explore '+projects.length+' projects, including '+projects.map(p=>p.title).join(', ')+'.',href:'#projects',link:'All projects'};
     return { text: 'I can answer questions about the information in this portfolio. Try “skills”, “MediTrack”, “retail project”, “internship”, “education” or “résumé”.' };
   }
@@ -98,6 +99,7 @@
       const peak = report.byMonth.reduce((best,item)=>item.value>best.value?item:best,report.byMonth[0]);
       const top = report.byCategory[0];
       function exportCsv() {
+        window.portfolioAnalyticsTrack?.("lab_csv_download");
         const url = URL.createObjectURL(new Blob([toCSV(report.rows)],{type:'text/csv;charset=utf-8'}));
         const a=document.createElement('a'); a.href=url; a.download='abhinaya-analytics-lab.csv'; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
       }

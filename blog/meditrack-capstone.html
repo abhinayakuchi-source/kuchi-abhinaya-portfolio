@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the project structure of my educational medicine reminder capstone, including its dashboard, authentication and documented API.">
+<title>My Journey Building MediTrack | Abhinaya Kuchi</title>
+<link rel="icon" href="../ak.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../blog.css">
+<script src="../analytics-config.js"></script><script src="../analytics.js" defer></script>
+<script src="../blog-page.js" defer></script>
+</head><body class="article-page">
+<header><div class="wrap top article-nav"><a class="logo" href="../index.html#blog" aria-label="Back to portfolio"><img src="../ak.svg" width="58" height="40" alt=""></a><a class="article-back" href="../index.html#blog">← All articles</a><button type="button" class="theme-toggle" id="article-theme" aria-label="Switch to light mode">☀</button></div></header>
+<main class="article-main">
+<div class="article-header"><span class="domain">Full Stack</span><h1>My Journey Building MediTrack</h1><p class="article-lead">Explore the project structure of my educational medicine reminder capstone, including its dashboard, authentication and documented API.</p><div class="article-author"><img src="../abhinaya.webp" alt="" width="40" height="40"><span><strong>Abhinaya Kuchi</strong><small>Technical blog</small></span></div><div class="extra-tags"><span class="extra-tag">MERN</span><span class="extra-tag">JWT</span><span class="extra-tag">Swagger</span></div></div>
+<figure class="article-image"><img src="../projects/meditrack.webp" alt="Screenshot from My Journey Building MediTrack"><figcaption>Project screenshot from the portfolio.</figcaption></figure><article class="article-content">
+<p>MediTrack is my educational capstone project from the She Builds program. The goal was to bring sample medicine reminders, schedule progress, completion tracking and stock information into one organized dashboard. The project is a software prototype intended for demonstration with fictional data.</p>
+<h2>1. Plan the application structure</h2>
+<p>The frontend uses React for interactive views. The backend uses Node.js and Express for API endpoints, and MongoDB stores application records. Each authenticated user's information should remain scoped to that account. Separating the interface, API logic and database helps make changes easier to test.</p>
+<div class="article-flow"><span>React dashboard</span><span>Express API</span><span>JWT authorization</span><span>MongoDB</span></div>
+<h2>2. Authentication and API behavior</h2>
+<p>Authentication establishes the user's identity, while authorization controls which records the user can read or modify. The backend validates inputs and checks account ownership for protected operations. An illustrative authorization pattern looks like this:</p>
+<pre><code>// Illustrative Express pattern, not a copied project route.
+app.get("/api/records", requireAuth, async (req, res) =&gt; {
+  const records = await Record.find({
+    userId: req.user.id
+  });
+  res.json(records);
+});</code></pre>
+<p>Here <code>requireAuth</code> represents verified authentication middleware and <code>Record</code> represents a sample database model. Actual route names and schemas are available in the project repository.</p>
+<h2>3. Test the dashboard and APIs</h2>
+<p>I used Postman to examine API requests and responses and Swagger to document available endpoints. Testing covers protected requests, missing or invalid values, changes to schedule status, and whether the dashboard reflects updated records.</p>
+<h2>4. Deployment and lessons</h2>
+<p>The project combines a React dashboard with an authenticated API, cloud database, documentation and a deployed demonstration. Local and hosted environments need appropriate configuration, including environment variables for connection details and authentication secrets. These values should be kept out of public source control.</p>
+<aside class="article-tip"><strong>What I learned</strong><p>The capstone helped me practice connecting data, APIs and interface behavior in a complete project. Please use fictional data only when exploring the demonstration; it does not provide medical advice.</p></aside>
+<div class="article-actions"><a class="button resume" href="https://github.com/abhinayakuchi-source/MediTrack-Intelligent-Medicine-Reminder-Tracking-System-capstone" target="_blank" rel="noopener noreferrer" data-analytics-event="project_link_click">GitHub repository</a><a class="button primary" href="https://meditrack-mern-capstone.onrender.com/login" target="_blank" rel="noopener noreferrer" data-analytics-event="project_link_click">Live demo</a></div></article>
+<section class="related-articles" aria-labelledby="related-title"><h2 id="related-title">More articles</h2><div class="related-grid"><a href="blinkit-dashboard.html"><span>Power BI</span><strong>How I Built My Blinkit Sales Dashboard</strong></a><a href="data-cleaning-python.html"><span>Python</span><strong>Practical Data Cleaning with Python and Pandas</strong></a><a href="sql-for-analytics.html"><span>SQL</span><strong>SQL Concepts Every Data Analyst Should Know</strong></a><a href="understanding-rag.html"><span>AI &amp; ML</span><strong>Understanding Generative AI and RAG</strong></a></div></section>
+</main>
+<footer class="article-footer"><div class="wrap"><p>© Abhinaya Kuchi · <a href="../index.html">Portfolio</a></p><button data-privacy-settings type="button">Privacy &amp; analytics</button></div></footer>
+</body></html>

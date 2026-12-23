@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Learn how document retrieval, embeddings, context and answer evaluation fit together in a retrieval-augmented generation system.">
+<title>Understanding Generative AI and RAG | Abhinaya Kuchi</title>
+<link rel="icon" href="../ak.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../blog.css">
+<script src="../analytics-config.js"></script><script src="../analytics.js" defer></script>
+<script src="../blog-page.js" defer></script>
+</head><body class="article-page">
+<header><div class="wrap top article-nav"><a class="logo" href="../index.html#blog" aria-label="Back to portfolio"><img src="../ak.svg" width="58" height="40" alt=""></a><a class="article-back" href="../index.html#blog">← All articles</a><button type="button" class="theme-toggle" id="article-theme" aria-label="Switch to light mode">☀</button></div></header>
+<main class="article-main">
+<div class="article-header"><span class="domain">AI &amp; ML</span><h1>Understanding Generative AI and RAG</h1><p class="article-lead">Learn how document retrieval, embeddings, context and answer evaluation fit together in a retrieval-augmented generation system.</p><div class="article-author"><img src="../abhinaya.webp" alt="" width="40" height="40"><span><strong>Abhinaya Kuchi</strong><small>Technical blog</small></span></div><div class="extra-tags"><span class="extra-tag">Generative AI</span><span class="extra-tag">RAG</span><span class="extra-tag">Embeddings</span></div></div>
+<article class="article-content">
+<p>Generative AI can produce useful text, but an answer may need evidence from a specific document or knowledge base. Retrieval-augmented generation (RAG) combines document retrieval with language generation to provide relevant context at answer time. This is an area I am learning as part of my AI and Data Science journey.</p>
+<h2>1. Prepare and index the documents</h2>
+<p>A RAG pipeline first extracts the text and relevant metadata from its source documents. Large documents are split into meaningful chunks. For semantic search, an embedding model converts chunks into numerical vectors, and a vector index stores those representations with source identifiers.</p>
+<div class="article-flow"><span>Documents</span><span>Chunking</span><span>Embeddings</span><span>Vector index</span></div>
+<h2>2. Retrieve relevant context</h2>
+<p>When a question arrives, the system searches the index using the question embedding or another retrieval method. The top matches become context for the language model. A robust system keeps track of the retrieved document, section and page so that answers can point back to evidence.</p>
+<h2>3. Generate a grounded response</h2>
+<p>The following pseudocode illustrates the separation between retrieval and generation. The functions represent components that would need to be implemented using the selected libraries and services.</p>
+<pre><code>def answer_question(question):
+    passages = retrieve(question, top_k=4)
+
+    if not passages:
+        return "I could not find supporting information."
+
+    context = format_with_sources(passages)
+    return generate_answer(
+        question=question,
+        context=context,
+        instructions="Use the supplied evidence. "
+                     "Say when the evidence is insufficient."
+    )</code></pre>
+<p>This approach can reduce unsupported answers, but it cannot guarantee factual accuracy. Retrieval may miss important passages, or generation may misuse the evidence. Protect private documents and keep any AI API credentials on a secure server, never inside public website JavaScript.</p>
+<h2>4. Evaluate the system</h2>
+<p>Test with answerable and unanswerable questions. Check whether retrieval finds the expected supporting passage, whether the generated answer matches that evidence, and whether the source reference is correct. If an answer is uncertain, the system should communicate the limitation.</p>
+<aside class="article-tip"><strong>Next learning goal</strong><p>Explore structure-aware document chunking, multimodal retrieval and systematic RAG evaluation. The portfolio's local Q&amp;A assistant uses curated answers and is separate from a live RAG system.</p></aside>
+<div class="article-actions"></div></article>
+<section class="related-articles" aria-labelledby="related-title"><h2 id="related-title">More articles</h2><div class="related-grid"><a href="blinkit-dashboard.html"><span>Power BI</span><strong>How I Built My Blinkit Sales Dashboard</strong></a><a href="data-cleaning-python.html"><span>Python</span><strong>Practical Data Cleaning with Python and Pandas</strong></a><a href="sql-for-analytics.html"><span>SQL</span><strong>SQL Concepts Every Data Analyst Should Know</strong></a><a href="meditrack-capstone.html"><span>Full Stack</span><strong>My Journey Building MediTrack</strong></a></div></section>
+</main>
+<footer class="article-footer"><div class="wrap"><p>© Abhinaya Kuchi · <a href="../index.html">Portfolio</a></p><button data-privacy-settings type="button">Privacy &amp; analytics</button></div></footer>
+</body></html>

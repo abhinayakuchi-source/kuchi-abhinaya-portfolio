@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A reproducible approach to missing values, duplicate records, data types and validation, using a small practice dataset.">
+<title>Practical Data Cleaning with Python and Pandas | Abhinaya Kuchi</title>
+<link rel="icon" href="../ak.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../blog.css">
+<script src="../analytics-config.js"></script><script src="../analytics.js" defer></script>
+<script src="../blog-page.js" defer></script>
+</head><body class="article-page">
+<header><div class="wrap top article-nav"><a class="logo" href="../index.html#blog" aria-label="Back to portfolio"><img src="../ak.svg" width="58" height="40" alt=""></a><a class="article-back" href="../index.html#blog">← All articles</a><button type="button" class="theme-toggle" id="article-theme" aria-label="Switch to light mode">☀</button></div></header>
+<main class="article-main">
+<div class="article-header"><span class="domain">Python</span><h1>Practical Data Cleaning with Python and Pandas</h1><p class="article-lead">A reproducible approach to missing values, duplicate records, data types and validation, using a small practice dataset.</p><div class="article-author"><img src="../abhinaya.webp" alt="" width="40" height="40"><span><strong>Abhinaya Kuchi</strong><small>Technical blog</small></span></div><div class="extra-tags"><span class="extra-tag">Python</span><span class="extra-tag">Pandas</span><span class="extra-tag">Data preparation</span></div></div>
+<article class="article-content">
+<p>Data cleaning is a foundation of reliable analysis. A dashboard or machine learning model can only be as useful as the records and assumptions behind it. This example shows a repeatable approach using a small synthetic dataset.</p>
+<h2>1. Inspect the dataset</h2>
+<pre><code>import pandas as pd
+
+df = pd.DataFrame({
+    "order_id": [101, 102, 102, 103, 104],
+    "category": [" Grocery ", "snacks", "snacks", None, "Beverages"],
+    "sales": ["250", "180", "180", None, "invalid"]
+})
+
+print(df.info())
+print(df.isna().sum())
+print(df.duplicated().sum())</code></pre>
+<p>Check the column types, missing fields, and full-row duplicate count before deciding how to transform the data. Keep a copy of the raw dataset for reproducibility.</p>
+<h2>2. Standardize and validate</h2>
+<pre><code>clean = df.drop_duplicates().copy()
+
+clean["category"] = (
+    clean["category"]
+    .astype("string")
+    .str.strip()
+    .str.title()
+    .fillna("Unknown")
+)
+
+clean["sales"] = pd.to_numeric(
+    clean["sales"], errors="coerce"
+)
+
+invalid_sales = clean[clean["sales"].isna()].copy()
+valid_sales = clean[clean["sales"].notna()].copy()</code></pre>
+<p>Converting invalid values to missing values makes the data quality issue visible. I separate unknown sales values from valid records for this exercise, since replacing unknown amounts with zero would change the sales calculation. In a real project, the treatment should follow a documented business rule.</p>
+<h2>3. Summarize the cleaned data</h2>
+<pre><code>summary = (
+    valid_sales.groupby("category", as_index=False)
+    .agg(total_sales=("sales", "sum"),
+         records=("order_id", "count"))
+)
+
+print(summary)
+print("Excluded rows:", len(invalid_sales))</code></pre>
+<p>The example has two usable records after exact-duplicate removal and value checks. Grocery contributes ₹250 and Snacks contributes ₹180. Two other records require investigation because sales values were missing or invalid.</p>
+<h2>4. Keep checks with the workflow</h2>
+<p>Validate required fields, allowed ranges and row counts after every significant transformation. Document any records excluded from analysis and why. When a table represents line items, an order ID may repeat legitimately, so choose duplicate criteria according to the record grain.</p>
+<aside class="article-tip"><strong>What I learned</strong><p>A transparent cleaning workflow makes analytical results easier to trust and reproduce.</p></aside>
+<div class="article-actions"></div></article>
+<section class="related-articles" aria-labelledby="related-title"><h2 id="related-title">More articles</h2><div class="related-grid"><a href="blinkit-dashboard.html"><span>Power BI</span><strong>How I Built My Blinkit Sales Dashboard</strong></a><a href="sql-for-analytics.html"><span>SQL</span><strong>SQL Concepts Every Data Analyst Should Know</strong></a><a href="understanding-rag.html"><span>AI &amp; ML</span><strong>Understanding Generative AI and RAG</strong></a><a href="meditrack-capstone.html"><span>Full Stack</span><strong>My Journey Building MediTrack</strong></a></div></section>
+</main>
+<footer class="article-footer"><div class="wrap"><p>© Abhinaya Kuchi · <a href="../index.html">Portfolio</a></p><button data-privacy-settings type="button">Privacy &amp; analytics</button></div></footer>
+</body></html>

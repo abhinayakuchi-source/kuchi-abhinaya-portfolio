@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="From retail records to interactive KPIs, outlet comparisons and business insights using Power Query and DAX.">
+<title>How I Built My Blinkit Sales Dashboard | Abhinaya Kuchi</title>
+<link rel="icon" href="../ak.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../blog.css">
+<script src="../analytics-config.js"></script><script src="../analytics.js" defer></script>
+<script src="../blog-page.js" defer></script>
+</head><body class="article-page">
+<header><div class="wrap top article-nav"><a class="logo" href="../index.html#blog" aria-label="Back to portfolio"><img src="../ak.svg" width="58" height="40" alt=""></a><a class="article-back" href="../index.html#blog">← All articles</a><button type="button" class="theme-toggle" id="article-theme" aria-label="Switch to light mode">☀</button></div></header>
+<main class="article-main">
+<div class="article-header"><span class="domain">Power BI</span><h1>How I Built My Blinkit Sales Dashboard</h1><p class="article-lead">From retail records to interactive KPIs, outlet comparisons and business insights using Power Query and DAX.</p><div class="article-author"><img src="../abhinaya.webp" alt="" width="40" height="40"><span><strong>Abhinaya Kuchi</strong><small>Technical blog</small></span></div><div class="extra-tags"><span class="extra-tag">Power BI</span><span class="extra-tag">DAX</span><span class="extra-tag">Retail analytics</span></div></div>
+<figure class="article-image"><img src="../projects/blinkit.webp" alt="Screenshot from How I Built My Blinkit Sales Dashboard"><figcaption>Project screenshot from the portfolio.</figcaption></figure><article class="article-content">
+<p>Retail data becomes much more useful when a report helps answer a specific business question. My Blinkit Sales Analytics Dashboard brings together <strong>8,523 retail records</strong> to explore sales performance, product categories and outlet characteristics in Power BI.</p>
+<h2>1. Prepare the data</h2>
+<p>Before creating charts, I review column types, missing values, inconsistent categories and duplicate records. In Power Query, I standardize the labels used for product and outlet categories, check numeric fields and make sure the sales column contains valid numeric values. I retain legitimate repeated transactions instead of removing rows solely because they look similar.</p>
+<h2>2. Define the business measures</h2>
+<p>Measures are calculated in the filter context of the report. An explicit DAX measure makes it easier to reuse the same definition on KPI cards, charts and slicers. These examples use an illustrative table name, <code>Retail</code>, and should be adapted to the source column names.</p>
+<pre><code>Total Sales = SUM(Retail[Sales])
+
+Record Count = COUNTROWS(Retail)
+
+Average Sales per Record =
+    DIVIDE([Total Sales], [Record Count], 0)</code></pre>
+<p>Average sales per record has a different meaning from average order value if the dataset has multiple rows per order. Defining the grain of the source data is essential before naming a KPI.</p>
+<h2>3. Design the report</h2>
+<p>I use KPI cards for an overview, bar charts for product and outlet comparisons, and slicers to narrow the report by category, location and outlet attributes. Charts and KPI cards respond to the same filters so users can examine a selected segment without changing the underlying data.</p>
+<h2>4. Interpret the results</h2>
+<p>Useful questions include which product categories contribute the most sales, which outlet characteristics are associated with higher performance, and whether comparisons change after applying a location filter. The original report is the place to inspect actual results; the measure examples here demonstrate the method.</p>
+<aside class="article-tip"><strong>What I learned</strong><p>A successful dashboard starts with clear measures and useful comparisons. Visual design should make those insights easier to understand.</p></aside>
+<div class="article-actions"><a class="button resume" href="https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI" target="_blank" rel="noopener noreferrer" data-analytics-event="project_link_click">GitHub repository</a></div></article>
+<section class="related-articles" aria-labelledby="related-title"><h2 id="related-title">More articles</h2><div class="related-grid"><a href="data-cleaning-python.html"><span>Python</span><strong>Practical Data Cleaning with Python and Pandas</strong></a><a href="sql-for-analytics.html"><span>SQL</span><strong>SQL Concepts Every Data Analyst Should Know</strong></a><a href="understanding-rag.html"><span>AI &amp; ML</span><strong>Understanding Generative AI and RAG</strong></a><a href="meditrack-capstone.html"><span>Full Stack</span><strong>My Journey Building MediTrack</strong></a></div></section>
+</main>
+<footer class="article-footer"><div class="wrap"><p>© Abhinaya Kuchi · <a href="../index.html">Portfolio</a></p><button data-privacy-settings type="button">Privacy &amp; analytics</button></div></footer>
+</body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practice joins, aggregation, common table expressions and window functions with example retail tables.">
+<title>SQL Concepts Every Data Analyst Should Know | Abhinaya Kuchi</title>
+<link rel="icon" href="../ak.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../blog.css">
+<script src="../analytics-config.js"></script><script src="../analytics.js" defer></script>
+<script src="../blog-page.js" defer></script>
+</head><body class="article-page">
+<header><div class="wrap top article-nav"><a class="logo" href="../index.html#blog" aria-label="Back to portfolio"><img src="../ak.svg" width="58" height="40" alt=""></a><a class="article-back" href="../index.html#blog">← All articles</a><button type="button" class="theme-toggle" id="article-theme" aria-label="Switch to light mode">☀</button></div></header>
+<main class="article-main">
+<div class="article-header"><span class="domain">SQL</span><h1>SQL Concepts Every Data Analyst Should Know</h1><p class="article-lead">Practice joins, aggregation, common table expressions and window functions with example retail tables.</p><div class="article-author"><img src="../abhinaya.webp" alt="" width="40" height="40"><span><strong>Abhinaya Kuchi</strong><small>Technical blog</small></span></div><div class="extra-tags"><span class="extra-tag">SQL</span><span class="extra-tag">PostgreSQL</span><span class="extra-tag">Business analytics</span></div></div>
+<article class="article-content">
+<p>SQL is the link between structured business data and the questions analysts want to answer. My Real-Time Retail &amp; E-Commerce Intelligence Platform uses PostgreSQL as part of its workflow. The following illustrative examples show SQL techniques that are useful in retail analysis.</p>
+<h2>1. Understand the table grain</h2>
+<p>Assume <code>orders</code> contains one row per order, with <code>order_id</code>, <code>customer_id</code>, <code>order_date</code> and <code>amount</code>. The <code>customers</code> table has one row per customer and a <code>region</code> field. The join key should be unique in the customers table before regional sales are calculated.</p>
+<h2>2. Combine and aggregate records</h2>
+<pre><code>SELECT c.region,
+       COUNT(o.order_id) AS orders,
+       SUM(o.amount) AS revenue
+FROM orders o
+JOIN customers c
+  ON o.customer_id = c.customer_id
+GROUP BY c.region
+ORDER BY revenue DESC;</code></pre>
+<p>This inner join includes orders with known customer records. A left join would retain unmatched orders, allowing missing customer information to be investigated.</p>
+<h2>3. Use common table expressions</h2>
+<pre><code>WITH monthly_sales AS (
+    SELECT DATE_TRUNC('month', order_date) AS month,
+           SUM(amount) AS revenue
+    FROM orders
+    GROUP BY 1
+)
+SELECT month, revenue,
+       LAG(revenue) OVER (ORDER BY month) AS previous_revenue
+FROM monthly_sales
+ORDER BY month;</code></pre>
+<p>A CTE separates monthly aggregation from the comparison step. The window function returns the preceding observed month's value. If the business needs calendar-month comparisons through periods with no orders, build a complete calendar before applying this calculation.</p>
+<h2>4. Rank customers by spend</h2>
+<pre><code>WITH customer_sales AS (
+    SELECT customer_id,
+           SUM(amount) AS total_spend
+    FROM orders
+    GROUP BY customer_id
+)
+SELECT customer_id, total_spend,
+       DENSE_RANK() OVER (
+           ORDER BY total_spend DESC
+       ) AS spend_rank
+FROM customer_sales;</code></pre>
+<p>Window functions retain the result rows while calculating a comparison across them. Use this to rank categories, compare time periods or calculate running totals without collapsing rows into a single total.</p>
+<aside class="article-tip"><strong>What I learned</strong><p>Accurate joins, well-defined metrics and readable query structure are essential for meaningful business insights.</p></aside>
+<div class="article-actions"><a class="button resume" href="https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence" target="_blank" rel="noopener noreferrer" data-analytics-event="project_link_click">GitHub repository</a></div></article>
+<section class="related-articles" aria-labelledby="related-title"><h2 id="related-title">More articles</h2><div class="related-grid"><a href="blinkit-dashboard.html"><span>Power BI</span><strong>How I Built My Blinkit Sales Dashboard</strong></a><a href="data-cleaning-python.html"><span>Python</span><strong>Practical Data Cleaning with Python and Pandas</strong></a><a href="understanding-rag.html"><span>AI &amp; ML</span><strong>Understanding Generative AI and RAG</strong></a><a href="meditrack-capstone.html"><span>Full Stack</span><strong>My Journey Building MediTrack</strong></a></div></section>
+</main>
+<footer class="article-footer"><div class="wrap"><p>© Abhinaya Kuchi · <a href="../index.html">Portfolio</a></p><button data-privacy-settings type="button">Privacy &amp; analytics</button></div></footer>
+</body></html>
