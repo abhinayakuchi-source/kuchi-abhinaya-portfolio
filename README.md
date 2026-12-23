@@ -1,10 +1,10 @@
-# Abhinaya Kuchi | Data Analytics, AI & Data Science Portfolio
+﻿# Abhinaya Kuchi | Data Analytics, AI & Data Science Portfolio
 
-A responsive static portfolio for Abhinaya Kuchi, a B.Tech AI and Data Science student at Prathyusha Engineering College (2024–2028).
+A responsive static portfolio for Abhinaya Kuchi, a B.Tech AI and Data Science student at Prathyusha Engineering College (2024â€“2028).
 
 ## Portfolio sections
 
-- Home with original professional photo and downloadable résumé
+- Home with original professional photo and downloadable rÃ©sumÃ©
 - About, vision, goal, innovation and passion
 - Technical skills and coding profiles
 - Learning roadmap
@@ -23,15 +23,15 @@ A responsive static portfolio for Abhinaya Kuchi, a B.Tech AI and Data Science s
 2. Student Performance Analytics Dashboard
 3. Student Placement Tracker (PlaceTrack)
 4. Cloud-Based Personal Carbon Footprint Tracker
-5. TaskFlow – Task Management System
-6. MediTrack – Intelligent Medicine Reminder & Tracking System
-7. FinTrack – Personal Finance Tracker
-8. SmartCart – React E-Commerce Website
+5. TaskFlow â€“ Task Management System
+6. MediTrack â€“ Intelligent Medicine Reminder & Tracking System
+7. FinTrack â€“ Personal Finance Tracker
+8. SmartCart â€“ React E-Commerce Website
 9. Calculator Application
 10. Snake Game
 11. Real-Time Retail & E-Commerce Intelligence Platform
 
-Projects retain existing source details, links and available images. The retail intelligence project is included from the latest résumé. The workflow diagrams summarize the project descriptions; they are not independently verified infrastructure diagrams. The résumé PDF and original photograph are unchanged.
+Projects retain existing source details, links and available images. The retail intelligence project is included from the latest rÃ©sumÃ©. The workflow diagrams summarize the project descriptions; they are not independently verified infrastructure diagrams. The rÃ©sumÃ© PDF and original photograph are unchanged.
 
 ## Preview locally in VS Code
 
@@ -39,13 +39,13 @@ Projects retain existing source details, links and available images. The retail 
 2. Open the folder containing index.html in VS Code.
 3. Install the Live Server extension if it is not installed.
 4. Right-click index.html and select Open with Live Server.
-5. Explore projects, the lab, the assistant, theme switching and résumé download.
+5. Explore projects, the lab, the assistant, theme switching and rÃ©sumÃ© download.
 
 No npm installation, build step, environment variables or API keys are needed.
 
 ## Update the existing GitHub Pages repository (recommended)
 
-Keep your existing repository — especially its hidden .git folder — and use its current deployment settings.
+Keep your existing repository â€” especially its hidden .git folder â€” and use its current deployment settings.
 
 1. In your current working VS Code repository, verify the folder with `git rev-parse --show-toplevel` and `git remote -v`.
 2. Extract this ZIP into a separate temporary folder.
@@ -77,7 +77,7 @@ git remote add origin YOUR_REPOSITORY_HTTPS_URL
 git push -u origin main
 ```
 
-In repository Settings → Pages, select Deploy from a branch → main → /(root), then save. The published URL will be shown after deployment.
+In repository Settings â†’ Pages, select Deploy from a branch â†’ main â†’ /(root), then save. The published URL will be shown after deployment.
 
 ## Contact form
 
@@ -87,25 +87,25 @@ The existing endpoint is https://formspree.io/f/mrpkogej. No change to the Forms
 
 The Analytics Lab uses 96 synthetic retail records. It is an interactive demonstration independent of the real project datasets. The displayed KPIs and chart values are calculated from the selected records, and CSV export uses the same filtered rows.
 
-Ask Abhinaya is a local curated Q&A assistant (rule-based, not an LLM or RAG service). It answers questions about this portfolio and links to relevant project, skill and résumé information. It does not transmit chat messages to a remote AI service.
+Ask Abhinaya is a local curated Q&A assistant (rule-based, not an LLM or RAG service). It answers questions about this portfolio and links to relevant project, skill and rÃ©sumÃ© information. It does not transmit chat messages to a remote AI service.
 
 Theme choice is stored in the visitor's browser. No visitor tracking is active by default and no external AI API is configured.
 
 ## File structure and maintenance
 
-- index.html — entry point, metadata and contact form markup
-- style.css — responsive design, theme overrides and new feature styles
-- portfolio.js — original compiled React bundle with project and content updates
-- extras.js — readable analytics, learning, vision, theme and Q&A functionality
-- contact.js — Formspree submission, validation and status messages
-- abhinaya.webp — original photograph
-- Abhinaya-Kuchi-Resume.pdf — uploaded résumé
-- projects/ and certificates/ — existing media
-- font*.woff2, ak.svg — local fonts and brand mark
-- blog/ — five standalone technical articles
-- blog-data.js, blog-list.js, blog-page.js, blog.css — search, layout and article features
-- analytics-config.js, analytics.js — optional analytics configuration and consent controls
-- .nojekyll — GitHub Pages static-file publishing
+- index.html â€” entry point, metadata and contact form markup
+- style.css â€” responsive design, theme overrides and new feature styles
+- portfolio.js â€” original compiled React bundle with project and content updates
+- extras.js â€” readable analytics, learning, vision, theme and Q&A functionality
+- contact.js â€” Formspree submission, validation and status messages
+- abhinaya.webp â€” original photograph
+-  â€” uploaded rÃ©sumÃ©
+- projects/ and certificates/ â€” existing media
+- font*.woff2, ak.svg â€” local fonts and brand mark
+- blog/ â€” five standalone technical articles
+- blog-data.js, blog-list.js, blog-page.js, blog.css â€” search, layout and article features
+- analytics-config.js, analytics.js â€” optional analytics configuration and consent controls
+- .nojekyll â€” GitHub Pages static-file publishing
 
 ## Verification
 
@@ -129,7 +129,8 @@ window.PORTFOLIO_GA_MEASUREMENT_ID = "G-..."; // replace with your actual ID
 ```
 
 5. Commit/push the updated file with the rest of the portfolio. No Google account password, API secret or credentials belong in your repository.
-6. Open the published portfolio and click Allow analytics in the preference card. Visit a blog article, use the résumé link or project link, and download an analytics lab CSV. Open GA4 Reports → Realtime to verify that events arrive. Normal reports may take longer to populate. Use Reports for users, pages, traffic acquisition and general device/geographic reporting.
+6. Open the published portfolio and click Allow analytics in the preference card. Visit a blog article, use the rÃ©sumÃ© link or project link, and download an analytics lab CSV. Open GA4 Reports â†’ Realtime to verify that events arrive. Normal reports may take longer to populate. Use Reports for users, pages, traffic acquisition and general device/geographic reporting.
 7. Look for manual events resume_download, project_link_click, blog_article_open and lab_csv_download. Counts include consenting visitors whose browsers permit analytics, so they may differ from total actual activity. A click indicates intent to download/open rather than a verified completed operation.
 
 Analytics is optional. No Google script loads until a visitor allows analytics. Visitors can reopen Privacy & analytics in the footer to decline future analytics. Contact form field contents and Q&A input are not manually collected by this integration. Data collection is limited to page visits and the named interaction events. Configuration and live traffic have to be verified in your own GA4 account. The privacy controls are implementation features; confirm that your published site's privacy notice and account configuration meet your applicable obligations.
+

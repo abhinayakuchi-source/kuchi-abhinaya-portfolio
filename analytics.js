@@ -1,4 +1,4 @@
-// Consent-controlled, owner-only GA4 analytics. No form contents are collected.
+﻿// Consent-controlled, owner-only GA4 analytics. No form contents are collected.
 (function () {
   'use strict';
   const id = String(window.PORTFOLIO_GA_MEASUREMENT_ID || '').trim().toUpperCase();
@@ -82,7 +82,7 @@
     const specified=a.getAttribute('data-analytics-event');
     if(specified && allowedEvents.has(specified)) return track(specified);
     const href=a.getAttribute('href')||'';
-    if (href.endsWith('Abhinaya-Kuchi-Resume.pdf')) return track('resume_download');
+    if (href.endsWith('Abhinayaresume1.pdf')) return track('resume_download');
     if (/^(?:\.\.\/)?blog\/[a-z-]+\.html$/.test(href) || (location.pathname.includes('/blog/') && /^[a-z-]+\.html$/.test(href))) return track('blog_article_open');
     if(a.closest('#projects, .detailBody, #training') && /^https?:/.test(href)) return track('project_link_click');
   });
@@ -90,3 +90,4 @@
   if(configured && preference==='allow')start();
   else if(configured && preference!=='decline')panel();
 })();
+
