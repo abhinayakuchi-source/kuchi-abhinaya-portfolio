@@ -1,459 +1,211 @@
-Abhinaya Kuchi
+# Abhinaya Kuchi | Personal Portfolio
 
-Aspiring Data Analyst | Artificial Intelligence & Data Science Student
+### Aspiring Data Analyst | Artificial Intelligence & Data Science Student
 
-📍 Thiruvallur, Tamil Nadu, India · 🎓 Class of 2028
+A personal portfolio website showcasing my technical skills, data analytics projects, development experience, certifications and learning journey.
 
-<p align="center">
-  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="./Abhinaya-Kuchi-Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View_CV-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/abhinayakuchi-source">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:abhinayakuchi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>---
-
-<p align="center">
-  <i>"Curious by nature, driven by innovation, and focused on creating impact through data and technology."</i>
-</p>👩‍💻 About Me
-
-I'm a third-year B.Tech student specializing in Artificial Intelligence and Data Science at Prathyusha Engineering College, passionate about transforming raw data into meaningful insights and building technology-driven solutions.
-
-- 📊 Interested in Data Analytics, Business Intelligence and Data Science.
-- 🐍 Use Python and SQL for data cleaning, analysis and exploration.
-- 📈 Build interactive dashboards and reports using Power BI.
-- 🤖 Explore Machine Learning, Deep Learning and Generative AI.
-- 🌐 Develop full-stack applications using React, Node.js and MongoDB.
-- 🚀 Actively looking for internship opportunities in Data Analytics and Data Science.
-
-I enjoy combining analytical thinking with practical development to create solutions that make information more useful and accessible.
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/kuchi-abhinaya-portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337)
 
 ---
 
-🧪 Explore My Analytics Lab
+## 👩‍💻 About the Portfolio
 
-<p align="center">
-  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/#lab">
-    <img src="https://img.shields.io/badge/Explore_Analytics_Lab-Interactive_Experience-7C3AED?style=for-the-badge" />
-  </a>
-</p>An interactive analytics experience built with 96 synthetic retail records.
+Welcome to my personal portfolio!
 
-- Filter records by region and product category.
-- Compare monthly sales trends.
-- Explore retail performance.
+I'm **Abhinaya Kuchi**, a third-year B.Tech student specializing in Artificial Intelligence and Data Science at Prathyusha Engineering College.
+
+I created this portfolio to showcase my journey in technology, with a particular focus on Data Analytics, Business Intelligence, Artificial Intelligence and Web Development.
+
+The website brings together my projects, technical skills, achievements and professional interests in one place.
+
+## 🎯 Portfolio Objectives
+
+- Present my technical skills and professional profile.
+- Showcase practical projects and real-world applications.
+- Highlight my experience, training and certifications.
+- Demonstrate my knowledge of Data Analytics and AI/ML.
+- Provide easy access to my resume, GitHub and LinkedIn.
+- Connect with recruiters, developers and potential collaborators.
+
+## ✨ Key Features
+
+### 🏠 Professional Introduction
+- Personal introduction and career objective.
+- Academic background and professional interests.
+- Direct links to my resume and professional profiles.
+
+### 🛠️ Technical Skills
+- Programming languages and development technologies.
+- Data Analytics and Business Intelligence tools.
+- Database management and backend technologies.
+- Artificial Intelligence and Machine Learning tools.
+
+### 🚀 Projects Showcase
+- Dedicated project sections with descriptions.
+- Technology stack information.
+- Direct GitHub repository links.
+- Live application demonstrations where available.
+- Project screenshots and supporting documentation.
+
+### 🧪 Interactive Analytics Lab
+An interactive retail analytics experience featuring 96 synthetic retail records.
+
+- Filter data by region and product category.
+- Explore monthly sales trends.
+- Compare retail performance.
 - Export filtered records as CSV.
 
----
+### 📝 Technical Blog
+Articles and learning resources covering topics such as:
+- Data Cleaning with Python and Pandas.
+- SQL Concepts for Data Analytics.
+- Generative AI and Retrieval-Augmented Generation.
+- MediTrack Capstone Development.
 
-🛠️ Technical Skills
+### 📬 Contact & Professional Links
+- Email contact.
+- LinkedIn profile.
+- GitHub repositories.
+- Resume access.
 
-Programming Languages
+## 🛠️ Technologies Used
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js" />
-</p>Data Analytics & Business Intelligence
+### Frontend Development
 
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
-</p>Core Concepts: Data Cleaning · Data Transformation · Exploratory Data Analysis · Data Visualization · DAX · Dashboard Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-Databases
+### Data Visualization
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-</p>Additional Tools: MongoDB Atlas · PyMongo · SQL
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
-Web Development
+### Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,chartjs" />
-</p>AI & Machine Learning
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
-</p>Exploring: MobileNet · EfficientNetB0 · Image Classification · Generative AI · Retrieval-Augmented Generation (RAG)
+### Deployment
 
-Developer Tools
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,anaconda,jupyter" />
-</p>---
+## 📊 Featured Projects
 
-🚀 Featured Projects
+The portfolio highlights projects across multiple technical domains.
 
-📊 1. Blinkit Sales Analytics Dashboard
+| Project | Category | Technologies |
+|---|---|---|
+| Blinkit Sales Analytics | Data Analytics | Power BI, DAX, Excel |
+| Retail & E-Commerce Intelligence | Business Intelligence | Python, PostgreSQL, SQL, Power BI |
+| Student Performance Analytics | Data Analytics | MongoDB, Python, Power BI |
+| MediTrack | Full-Stack Development | React, Node.js, MongoDB |
+| Personal Carbon Footprint Tracker | Data Visualization | JavaScript, Chart.js |
+| TaskFlow | Web Development | Node.js, Express, MongoDB |
+| FinTrack | Web Development | JavaScript, Chart.js |
+| SmartCart | E-Commerce | React, Vite |
+| Smart Waste Classifier | Deep Learning | Python, TensorFlow |
 
-"⌘ Repository" (https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI) · "↗ Dashboard Preview" (./projects/blinkit.webp) · "Read Case Study" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/blinkit-dashboard.html)
+Explore the live website to view project details, screenshots and available demonstrations.
 
-- Analyzed 8,523 grocery records across 10 outlets using Power Query and DAX.
-- Developed interactive dashboards to evaluate sales, item categories, outlet sizes and location performance.
+## 📁 Repository Structure
 
-Technologies: Power BI · Power Query · DAX · Data Analytics
+The repository contains the website source code, project resources and supporting assets.
 
-🛒 2. Real-Time Retail & E-Commerce Intelligence Platform
+```text
+kuchi-abhinaya-portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── documents/
+│
+├── projects/
+│   ├── blinkit.webp
+│   └── student.webp
+│
+├── blog/
+│   ├── data-cleaning-python.html
+│   ├── sql-for-analytics.html
+│   ├── understanding-rag.html
+│   └── meditrack-capstone.html
+│
+└── README.md
+```
 
-"⌘ Repository" (https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)
+*Note: The structure above is an illustrative overview. Actual folders and filenames may differ in the repository.*
 
-- Cleaned and processed retail and e-commerce order data using Python.
-- Used PostgreSQL and SQL to analyze sales, orders and customer trends, presenting insights through Power BI.
+## 🚀 Getting Started
 
-Technologies: Python · PostgreSQL · SQL · Power BI
+You can run the portfolio locally by following these steps.
 
-🎓 3. Student Performance Analytics Dashboard
+**1. Clone the repository**
 
-"⌘ Repository" (https://github.com/abhinayakuchi-source/Student-Performance-Analytics-DashBoard) · "↗ Dashboard Preview" (./projects/student.webp)
+```bash
+git clone https://github.com/abhinayakuchi-source/kuchi-abhinaya-portfolio.git
+```
 
-- Queried MongoDB records using PyMongo and prepared datasets with pandas.
-- Developed an interactive Power BI dashboard with course and city filters and student-level drill-through analysis.
+**2. Navigate to the project directory**
 
-Technologies: MongoDB · PyMongo · Python · pandas · Power BI
+```bash
+cd kuchi-abhinaya-portfolio
+```
 
-🏥 4. MediTrack – Intelligent Medicine Reminder System
+**3. Open the project**
 
-"⌘ Repository" (https://github.com/abhinayakuchi-source/MediTrack-Intelligent-Medicine-Reminder-Tracking-System-capstone) · "↗ Live Demo" (https://meditrack-mern-capstone.onrender.com/login) · "API Documentation" (https://meditrack-mern-capstone.onrender.com/api-docs/)
+Open `index.html` in your browser, or use the Live Server extension in Visual Studio Code.
 
-- Built a medicine management dashboard with schedules, reminders, completion history and stock tracking.
-- Developed REST APIs using Express and MongoDB Atlas, implemented JWT authentication and documented endpoints using Swagger.
+No backend setup is required for the static portfolio website.
 
-Technologies: React · Node.js · Express · MongoDB Atlas · JWT · Swagger
+## 🌐 Live Deployment
 
----
+The portfolio is published using GitHub Pages.
 
-💡 More Projects
+[![VISIT LIVE PORTFOLIO](https://img.shields.io/badge/VISIT_LIVE_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)
 
-Project| Description| Technologies| Links
-CarbonTrack| Personal carbon footprint tracking and emissions visualization.| JavaScript, Chart.js| "Repository" (https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) · "Live Demo" (https://carbontrack-platform.netlify.app/)
-PlaceTrack| Student placement and interview tracking dashboard.| React, JavaScript| "Repository" (https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) · "Live Demo" (https://abhinayakuchi-source.github.io/placetrack-student-placement-dashboard/)
-TaskFlow| Task management system with priority filters and REST APIs.| Node.js, Express| "Repository" (https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System) · "Live Demo" (https://taskflow-task-management-system.netlify.app/)
-FinTrack| Personal finance tracker with charts, currency conversion and CSV export.| JavaScript, Chart.js| "Repository" (https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) · "Live Demo" (https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/)
-SmartCart| React-based e-commerce storefront with search, wishlist and cart.| React, Vite| "Repository" (https://github.com/abhinayakuchi-source/SmartCart-React-Ecommerce) · "Live Demo" (https://smartcart-store.netlify.app/)
-Smart Waste Classifier| Image classification system for waste categories.| Python, MobileNet| "Repository" (https://github.com/abhinayakuchi-source/smart-waste-classifier)
-Python Calculator| Command-line calculator with arithmetic operations.| Python| "Repository" (https://github.com/abhinayakuchi-source/Calculator-Project)
-Snake Game| Interactive snake game with scoring and collision detection.| Python, Pygame| "Repository" (https://github.com/abhinayakuchi-source/Snake-Game-Project)
+## 🎓 About Me
 
----
+| Detail | Information |
+|---|---|
+| Name | Abhinaya Kuchi |
+| Education | B.Tech – Artificial Intelligence & Data Science |
+| Institution | Prathyusha Engineering College |
+| Graduation | 2028 |
+| Location | Thiruvallur, Tamil Nadu, India |
+| Career Interest | Data Analyst / Data Scientist |
+| Primary Skills | Python, SQL, Power BI |
+| Additional Interests | AI/ML, Business Intelligence, Web Development |
 
-💼 Experience & Training
+## 🎯 Career Objective
 
-Team Everest – She Builds
+My goal is to build a career in Data Analytics and Data Science by combining programming, analytical thinking, business intelligence and machine learning.
 
-Technical Training & Capstone Project
+I enjoy transforming raw data into meaningful insights and developing practical solutions that support informed decision-making.
 
-- Developed five web projects and worked on practical product development.
-- Built MediTrack using React, REST APIs, Express and MongoDB.
-- Gained experience in solution design, frontend development and database integration.
+## 📬 Connect With Me
 
-InternPe – Python Programming
+I'm always interested in learning opportunities, internships, technical collaborations and exciting projects.
 
-- Practiced Python programming through hands-on development.
-- Implemented a Snake Game using Pygame with keyboard controls and scoring.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)
 
-VirtualWorksLab
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337)
 
-- Gained exposure to data analytics concepts and practical workflows.
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source)
 
----
-
-🎓 Education
-
-Qualification| Institution| Year
-B.Tech – Artificial Intelligence and Data Science| Prathyusha Engineering College| 2024–2028
-Intermediate – MPC| Narayana Junior College, Nellore| 2022–2024
-SSC| Don Bosco English Medium School, Kaluvai| 2022
-
----
-
-🏆 Certifications & Courses
-
-- NPTEL – Python for Data Science
-- NPTEL – Introduction to Internet of Things (Elite and Silver)
-- NPTEL – Developing Soft Skills and Personality
-- Oracle University – Oracle Cloud Infrastructure Certified Foundations Associate
-- Tata – GenAI Powered Data Analytics Job Simulation
-- Coursera – Introduction to Data Analysis using Microsoft Excel
-- TCS iON – Career Edge – Young Professional
-- IBM SkillsBuild – Artificial Intelligence
-- Infosys Springboard – Python Programming
-
----
-
-✍️ Technical Writing
-
-I enjoy documenting what I learn and sharing practical technical knowledge.
-
-- "Practical Data Cleaning with Python and pandas" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/data-cleaning-python.html)
-- "SQL Concepts Every Data Analyst Should Know" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/sql-for-analytics.html)
-- "Understanding Generative AI and RAG" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/understanding-rag.html)
-- "My Journey Building MediTrack" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/meditrack-capstone.html)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinayakuchi@gmail.com)
 
 ---
-
-👩‍💻 Coding Profiles
-
-<p align="left">
-  <a href="https://leetcode.com/u/Abhinaya980/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/abhinayakuchi">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>---
-
-📬 Let's Connect
-
-I'm actively looking for opportunities to learn, collaborate and contribute to real-world projects in Data Analytics, Data Science and AI/ML.
 
 <p align="center">
-  <a href="mailto:abhinayakuchi@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p><p align="center">
-  <i>Curious by nature. Driven by innovation. Focused on creating impact.</i>
-</p><p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
-</p>-2563EB?style=for-the-badge" />
-  </a>
-  <a href="./Abhinaya-Kuchi-Resume.pdf">
-    <img src="https://img.shields.io/badge/📄_Resume-View_Resume-0F766E?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/abhinayakuchi-source">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:abhinayakuchi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>---
-
-«"Curious by nature, driven by innovation, and focused on creating impact through data and technology."»
-
-👩‍💻 About Me
-
-I'm a third-year B.Tech student specializing in Artificial Intelligence and Data Science at Prathyusha Engineering College, passionate about transforming raw data into meaningful insights and building technology-driven solutions.
-
-- 📊 Interested in Data Analytics, Business Intelligence and Data Science.
-- 🐍 Use Python and SQL for data cleaning, analysis and exploration.
-- 📈 Build interactive dashboards and reports using Power BI.
-- 🤖 Explore Machine Learning, Deep Learning and Generative AI.
-- 🌐 Develop full-stack applications using React, Node.js and MongoDB.
-- 🚀 Actively looking for internship opportunities in Data Analytics and Data Science.
-
-I enjoy combining analytical thinking with practical development to create solutions that make information more useful and accessible.
-
-🧪 Explore My Analytics Lab
+  <i>"Curious by nature. Driven by innovation. Focused on creating impact through data and technology."</i>
+</p>
 
 <p align="center">
-  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/#lab">
-    <img src="https://img.shields.io/badge/Explore_Analytics_Lab-Interactive_Dashboard-7C3AED?style=for-the-badge" />
-  </a>
-</p>Explore 96 synthetic retail records through an interactive analytics experience.
-
-- Filter records by region and product category.
-- Compare monthly sales trends.
-- Explore retail performance.
-- Export filtered records as CSV.
-
----
-
-🛠️ Technical Skills
-
-Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js" />
-</p>Data Analytics & Business Intelligence
-
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
-</p>Core Concepts: Data Cleaning · Data Transformation · Exploratory Data Analysis · Data Visualization · DAX · Dashboard Development
-
-Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-</p>Additional Tools: MongoDB Atlas · PyMongo · SQL
-
-Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,chartjs" />
-</p>AI & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
-</p>Exploring: MobileNet · EfficientNetB0 · Image Classification · Generative AI · Retrieval-Augmented Generation (RAG)
-
-Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,anaconda,jupyter" />
-</p>---
-
-🚀 Featured Projects
-
-📊 1. Blinkit Sales Analytics Dashboard
-
-""Repository" (https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square&logo=github)" (https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI)
-""Dashboard" (https://img.shields.io/badge/Power_BI-View_Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)" (./projects/blinkit.webp)
-
-- Analyzed 8,523 grocery records across 10 outlets using Power Query and DAX.
-- Developed interactive dashboards to evaluate sales, item categories, outlet sizes and location performance.
-
-Technologies: Power BI · Power Query · DAX · Data Analytics
-
-🛒 2. Real-Time Retail & E-Commerce Intelligence Platform
-
-""Repository" (https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square&logo=github)" (https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)
-
-- Cleaned and processed retail and e-commerce order data using Python.
-- Organized data in PostgreSQL and used SQL queries to analyze sales, orders and customer trends, presenting insights through Power BI.
-
-Technologies: Python · PostgreSQL · SQL · Power BI
-
-🎓 3. Student Performance Analytics Dashboard
-
-""Repository" (https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square&logo=github)" (https://github.com/abhinayakuchi-source/Student-Performance-Analytics-DashBoard)
-""Dashboard" (https://img.shields.io/badge/Power_BI-View_Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)" (./projects/student.webp)
-
-- Queried MongoDB student records using PyMongo and prepared datasets with pandas.
-- Developed an interactive Power BI dashboard with course and city filters and student-level drill-through analysis.
-
-Technologies: MongoDB · PyMongo · Python · pandas · Power BI
-
-🏥 4. MediTrack – Intelligent Medicine Reminder System
-
-""Repository" (https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square&logo=github)" (https://github.com/abhinayakuchi-source/MediTrack-Intelligent-Medicine-Reminder-Tracking-System-capstone)
-""Live Demo" (https://img.shields.io/badge/Live_Demo-Visit_App-16A34A?style=flat-square)" (https://meditrack-mern-capstone.onrender.com/login)
-""API" (https://img.shields.io/badge/API-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)" (https://meditrack-mern-capstone.onrender.com/api-docs/)
-
-- Built a medicine management dashboard with schedules, reminders, completion history and stock tracking.
-- Developed REST APIs using Express and MongoDB Atlas, implemented JWT authentication and documented endpoints using Swagger.
-
-Technologies: React · Node.js · Express · MongoDB Atlas · JWT · Swagger
-
----
-
-💡 More Projects
-
-Project| Description| Technologies| Links
-CarbonTrack| Personal carbon footprint tracking and emissions visualization.| JavaScript, Chart.js| "Repo" (https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) · "Demo" (https://carbontrack-platform.netlify.app/)
-PlaceTrack| Student placement and interview tracking dashboard.| React, JavaScript| "Repo" (https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) · "Demo" (https://abhinayakuchi-source.github.io/placetrack-student-placement-dashboard/)
-TaskFlow| Task management system with priority filters and REST APIs.| Node.js, Express| "Repo" (https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System) · "Demo" (https://taskflow-task-management-system.netlify.app/)
-FinTrack| Personal finance tracker with charts, currency conversion and CSV export.| JavaScript, Chart.js| "Repo" (https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) · "Demo" (https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/)
-SmartCart| React-based e-commerce storefront with search, wishlist and cart.| React, Vite| "Repo" (https://github.com/abhinayakuchi-source/SmartCart-React-Ecommerce) · "Demo" (https://smartcart-store.netlify.app/)
-Smart Waste Classifier| Image classification system for waste categories.| Python, MobileNet| "Repository" (https://github.com/abhinayakuchi-source/smart-waste-classifier)
-Python Calculator| Command-line calculator with arithmetic operations.| Python| "Repository" (https://github.com/abhinayakuchi-source/Calculator-Project)
-Snake Game| Interactive snake game with scoring and collision detection.| Python, Pygame| "Repository" (https://github.com/abhinayakuchi-source/Snake-Game-Project)
-
----
-
-💼 Experience & Training
-
-Team Everest – She Builds
-
-Technical Training & Capstone Project | Team Everest
-
-- Developed five web projects and worked on practical product development.
-- Built MediTrack using React, REST APIs, Express and MongoDB.
-- Gained experience in solution design, frontend development and database integration.
-
-InternPe – Python Programming
-
-- Practiced Python programming through hands-on development.
-- Implemented a Snake Game using Pygame with keyboard controls and scoring.
-
-VirtualWorksLab
-
-- Gained exposure to data analytics concepts and practical workflows.
-
----
-
-🎓 Education
-
-Qualification| Institution| Year
-B.Tech – Artificial Intelligence and Data Science| Prathyusha Engineering College| 2024–2028
-Intermediate – MPC| Narayana Junior College, Nellore| 2022–2024
-SSC| Don Bosco English Medium School, Kaluvai| 2022
-
----
-
-🏆 Certifications & Courses
-
-- NPTEL – Python for Data Science
-- NPTEL – Introduction to Internet of Things (Elite and Silver)
-- NPTEL – Developing Soft Skills and Personality
-- Oracle University – Oracle Cloud Infrastructure Certified Foundations Associate
-- Tata – GenAI Powered Data Analytics Job Simulation
-- Coursera – Introduction to Data Analysis using Microsoft Excel
-- TCS iON – Career Edge – Young Professional
-- IBM SkillsBuild – Artificial Intelligence
-- Infosys Springboard – Python Programming
-
----
-
-✍️ Technical Writing
-
-I also enjoy documenting what I learn and sharing practical technical knowledge.
-
-- "Practical Data Cleaning with Python and pandas" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/data-cleaning-python.html)
-- "SQL Concepts Every Data Analyst Should Know" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/sql-for-analytics.html)
-- "Understanding Generative AI and RAG" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/understanding-rag.html)
-- "My Journey Building MediTrack" (https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/meditrack-capstone.html)
-
----
-
-👩‍💻 Coding Profiles
-
-<p align="left">
-  <a href="https://leetcode.com/u/Abhinaya980/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/abhinayakuchi">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>---
-
-📬 Let's Connect!
-
-I'm actively looking for opportunities to learn, collaborate and contribute to real-world projects in Data Analytics, Data Science and AI/ML.
-
-<p align="center">
-  <a href="mailto:abhinayakuchi@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p><p align="center">
-  <i>"Curious by nature. Driven by innovation. Focused on creating impact."</i>
-</p><p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
+  ⭐ Thank you for visiting my portfolio repository!
 </p>
