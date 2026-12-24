@@ -99,7 +99,7 @@ Theme choice is stored in the visitor's browser. No visitor tracking is active b
 - extras.js — readable analytics, learning, vision, theme and Q&A functionality
 - contact.js — Formspree submission, validation and status messages
 - abhinaya.webp — original photograph
-- Abhinayaresume1.pdf — uploaded résumé
+- Abhinaya_Kuchi_Resume.pdf — uploaded résumé
 - projects/ and certificates/ — existing media
 - font*.woff2, ak.svg — local fonts and brand mark
 - blog/ — five standalone technical articles

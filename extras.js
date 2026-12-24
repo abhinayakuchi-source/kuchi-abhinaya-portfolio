@@ -36,7 +36,7 @@
       const p = projects.find(p => normalize(p.title).includes(projectKeys[index]));
       if (p) return { text: p.title + ': ' + p.description + ' Technologies: ' + p.tech.join(', ') + '. ' + p.contribution, href: p.url, link: 'View project repository' };
     }
-    if (/resume|cv|curriculum/.test(q)) return { text: 'Download Abhinaya’s latest résumé, including education, analytics skills and selected projects.', href: 'Abhinayaresume1.pdf', link: 'Download résumé', download: true };
+    if (/resume|cv|curriculum/.test(q)) return { text: 'Download Abhinaya’s latest résumé, including education, analytics skills and selected projects.', href: 'Abhinaya_Kuchi_Resume.pdf', link: 'Download résumé', download: true };
     if (/training|experience|she builds|team everest|internpe|virtualworkslab/.test(q)) return {text:'Abhinaya has shared Data Analytics experience at VirtualWorksLab, a Python programming project for InternPe and Team Everest’s She Builds project-based training, including the MediTrack capstone.',href:'#training',link:'Training and experience'};
     if (/intern|hire|job|available|availability|opportunit/.test(q)) return { text: 'Abhinaya is seeking opportunities to apply her skills in data analytics, data science and AI. Use the contact form to discuss internships or relevant roles.', href:'#contact',link:'Get in touch' };
     if (/skill|technolog|python|sql|power bi|excel|machine learning|tools/.test(q)) return { text: 'Core analytics skills include Python, SQL, Power BI, DAX, Power Query, Excel, data cleaning, preprocessing and exploratory analysis. She also works with PostgreSQL, MongoDB, Git and web development, and is building knowledge of ML and generative AI.',href:'#skills',link:'Explore skills' };

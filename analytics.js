@@ -82,7 +82,7 @@
     const specified=a.getAttribute('data-analytics-event');
     if(specified && allowedEvents.has(specified)) return track(specified);
     const href=a.getAttribute('href')||'';
-    if (href.endsWith('Abhinayaresume1.pdf')) return track('resume_download');
+    if (href.endsWith('Abhinaya_Kuchi_Resume.pdf')) return track('resume_download');
     if (/^(?:\.\.\/)?blog\/[a-z-]+\.html$/.test(href) || (location.pathname.includes('/blog/') && /^[a-z-]+\.html$/.test(href))) return track('blog_article_open');
     if(a.closest('#projects, .detailBody, #training') && /^https?:/.test(href)) return track('project_link_click');
   });
