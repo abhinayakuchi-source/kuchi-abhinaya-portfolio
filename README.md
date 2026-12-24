@@ -1,135 +1,113 @@
-# Abhinaya Kuchi | Data Analytics, AI & Data Science Portfolio
+# Abhinaya Kuchi
 
-A responsive static portfolio for Abhinaya Kuchi, a B.Tech AI and Data Science student at Prathyusha Engineering College (2024–2028).
+**Aspiring Data Analyst · B.Tech in Artificial Intelligence and Data Science · Class of 2028**  
+Thiruvallur, Tamil Nadu, India
 
-## Portfolio sections
+[Portfolio](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/) · [Résumé](./Abhinaya-Kuchi-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337) · [GitHub](https://github.com/abhinayakuchi-source) · [Email](mailto:abhinayakuchi@gmail.com)
 
-- Home with original professional photo and downloadable résumé
-- About, vision, goal, innovation and passion
-- Technical skills and coding profiles
-- Learning roadmap
-- Internships and training, including She Builds, InternPe and VirtualWorksLab
-- Eleven project case studies with available screenshots, GitHub links and live demos
-- Interactive retail analytics lab with KPI cards, region/category filters, monthly and category charts, a data table and filtered CSV export
-- Education, achievements and certifications
-- Contact form using the existing Formspree endpoint
-- Light/dark theme and a local portfolio question-and-answer assistant
-- Five technical blog articles with search and category filters
-- Optional consent-controlled Google Analytics 4 integration (disabled until configured)
+I’m a third-year student at **Prathyusha Engineering College** looking for an internship in **data analytics or data science**. I use Python and SQL to prepare data and Power BI to build reports that people can explore.
 
-### Projects
+My projects cover retail sales, student performance and personal carbon emissions. I also build web apps with React, Node.js and MongoDB.
 
-1. Blinkit Sales Analytics Dashboard
-2. Student Performance Analytics Dashboard
-3. Student Placement Tracker (PlaceTrack)
-4. Cloud-Based Personal Carbon Footprint Tracker
-5. TaskFlow – Task Management System
-6. MediTrack – Intelligent Medicine Reminder & Tracking System
-7. FinTrack – Personal Finance Tracker
-8. SmartCart – React E-Commerce Website
-9. Calculator Application
-10. Snake Game
-11. Real-Time Retail & E-Commerce Intelligence Platform
+[Try my Analytics Lab](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/#lab) to filter 96 synthetic retail records by region and category, compare monthly sales, and export the filtered rows as a CSV.
 
-Projects retain existing source details, links and available images. The retail intelligence project is included from the latest résumé. The workflow diagrams summarize the project descriptions; they are not independently verified infrastructure diagrams. The résumé PDF and original photograph are unchanged.
+## Featured projects
 
-## Preview locally in VS Code
+### [Blinkit Sales Analytics Dashboard](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI)
 
-1. Extract all files.
-2. Open the folder containing index.html in VS Code.
-3. Install the Live Server extension if it is not installed.
-4. Right-click index.html and select Open with Live Server.
-5. Explore projects, the lab, the assistant, theme switching and résumé download.
+I used Power Query to prepare **8,523 grocery records across 10 outlets** and DAX to calculate sales, item counts and average ratings. The Power BI report lets users compare product categories, outlet sizes and location tiers.
 
-No npm installation, build step, environment variables or API keys are needed.
+| Outlet type | Item records | Total sales | Average sale per item |
+| --- | ---: | ---: | ---: |
+| Supermarket Type 1 | 5,577 | 787,549.89 | 141.21 |
+| Grocery Store | 1,083 | 151,939.15 | 140.29 |
 
-## Update the existing GitHub Pages repository (recommended)
+**What stood out** — Supermarket Type 1 recorded over five times the total sales of grocery stores, yet average sales per item differed by less than 1%. The larger number of item records explains most of the gap.
 
-Keep your existing repository — especially its hidden .git folder — and use its current deployment settings.
+[View the dashboard](./projects/blinkit.webp) · [Read how I built it](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/blinkit-dashboard.html)
 
-1. In your current working VS Code repository, verify the folder with `git rev-parse --show-toplevel` and `git remote -v`.
-2. Extract this ZIP into a separate temporary folder.
-3. Copy **all files and folders inside the extracted folder** into your existing local portfolio project folder. Accept replacement of matching files. Keep the .git folder and any unrelated files. The new extras.js file must be included.
-4. Test the updated page with Live Server.
-5. In the existing project terminal, run:
+### [Real-Time Retail & E-Commerce Intelligence Platform](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)
+
+I cleaned retail and online order data in Python, organized it into tables in PostgreSQL and wrote SQL queries to analyze sales, orders and customers. I used Power BI to present the trends from those queries.
+
+### [Student Performance Analytics Dashboard](https://github.com/abhinayakuchi-source/Student-Performance-Analytics-DashBoard)
+
+I queried MongoDB with PyMongo, prepared academic records in pandas and built a [Power BI report](./projects/student.webp). Readers can filter by course and city, then drill through to the student records behind a result.
+
+### [MediTrack](https://github.com/abhinayakuchi-source/MediTrack-Intelligent-Medicine-Reminder-Tracking-System-capstone)
+
+For my **She Builds** capstone, I built a React dashboard for family medicine schedules, reminders, completion history and stock levels. I connected it to an Express API backed by MongoDB Atlas, added JWT authentication and documented the endpoints in Swagger.
+
+[Try the educational demo](https://meditrack-mern-capstone.onrender.com/login) with fictional data only · [Explore the API](https://meditrack-mern-capstone.onrender.com/api-docs/)
+
+## More projects
+
+| Project and source code | What I built | Demo |
+| --- | --- | --- |
+| [CarbonTrack](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) | A Chart.js dashboard that compares estimated emissions from travel, electricity, fuel and lifestyle activities against monthly goals. | [Open](https://carbontrack-platform.netlify.app/) |
+| [PlaceTrack](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) | A React dashboard for job applications and interviews that saves progress in the browser. | [Open](https://abhinayakuchi-source.github.io/placetrack-student-placement-dashboard/) |
+| [TaskFlow](https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System) | A searchable task manager with priority filters, due dates and a Node.js REST API tested in Postman. | [Open](https://taskflow-task-management-system.netlify.app/) |
+| [FinTrack](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) | A JavaScript finance tracker with category charts, currency conversion and CSV export. | [Open](https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/) |
+| [SmartCart](https://github.com/abhinayakuchi-source/SmartCart-React-Ecommerce) | A React storefront with product search, a wishlist and a shopping cart. The demo is branded Kartly. | [Open](https://smartcart-store.netlify.app/) |
+| [Python Calculator](https://github.com/abhinayakuchi-source/Calculator-Project) | A command-line calculator with four arithmetic operations and a check for division by zero. | [Preview](./projects/calculator.webp) |
+| [Snake Game](https://github.com/abhinayakuchi-source/Snake-Game-Project) | A Pygame project with keyboard controls, scoring and collision detection. | [Preview](./projects/snake.webp) |
+
+## Languages and technical skills
+
+| Area | Skills |
+| --- | --- |
+| Programming and querying | Python, SQL, JavaScript, Java (basic) |
+| Data analysis | pandas, Excel, data cleaning, transformation and exploratory data analysis |
+| Business intelligence | Power BI, Power Query, DAX, interactive dashboards |
+| Databases | PostgreSQL, MySQL, MongoDB, MongoDB Atlas, PyMongo |
+| Web development | HTML, CSS, React, Node.js, Express, REST APIs, Chart.js |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook, Postman, Swagger |
+
+I’m also exploring image classification with TensorFlow, MobileNet and EfficientNetB0, along with generative AI and retrieval-augmented generation (RAG).
+
+**Coding profiles** · [LeetCode](https://leetcode.com/u/Abhinaya980/) · [HackerRank](https://www.hackerrank.com/profile/abhinayakuchi)
+
+## Experience and training
+
+- **Team Everest · She Builds** — Built five web projects, including MediTrack, while learning to connect React interfaces to REST APIs and MongoDB.
+- **InternPe · Python programming** — Implemented keyboard input, scoring and collision detection for a Snake game using Pygame.
+- **VirtualWorksLab** — Data analytics experience.
+
+## Education
+
+| Qualification | Institution | Year |
+| --- | --- | --- |
+| B.Tech in Artificial Intelligence and Data Science | Prathyusha Engineering College, Thiruvallur | 2024–2028 (expected) |
+| Intermediate in Mathematics, Physics and Chemistry | Narayana Junior College, Nellore | 2022–2024 |
+| Secondary School Certificate | Don Bosco English Medium School, Kaluvai | 2022 |
+
+## Certifications and courses
+
+- **NPTEL** — [Introduction to Internet of Things](./certificates/nptel-iot.jpg) (**Elite and Silver**), [Python for Data Science](./certificates/nptel-python.webp) and [Developing Soft Skills and Personality](./certificates/nptel-soft-skills.jpg)
+- **Oracle University** — [Oracle Cloud Infrastructure Certified Foundations Associate](./certificates/oracle-cloud.jpg)
+- **Coursera** — [Introduction to Data Analysis using Microsoft Excel](./certificates/coursera-excel.jpg)
+- **TCS iON** — [Career Edge – Young Professional](./certificates/tcs-career-edge.jpg)
+- **Tata** — GenAI Powered Data Analytics Job Simulation
+- **IBM SkillsBuild** — Artificial Intelligence
+- **Infosys Springboard** — Python Programming
+
+## Technical writing
+
+- [Practical Data Cleaning with Python and pandas](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/data-cleaning-python.html)
+- [SQL Concepts Every Data Analyst Should Know](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/sql-for-analytics.html)
+- [Understanding Generative AI and RAG](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/understanding-rag.html)
+- [My Journey Building MediTrack](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/blog/meditrack-capstone.html)
+
+## Run the portfolio locally
+
+This repository contains the static portfolio website, including project case studies, interactive Analytics Lab and technical articles. From the folder containing `index.html`, run the following command with Python 3.
 
 ```sh
-git status
-git add .
-git commit -m "Enhance portfolio with analytics lab and project case studies"
-git push
+python -m http.server 8000
 ```
 
-The existing GitHub Pages URL stays the same. Wait for the Pages deployment in GitHub Actions, then refresh your site with Ctrl+F5.
+Open [localhost:8000](http://localhost:8000/) in your browser. You can also open `index.html` with Live Server in VS Code.
 
-If the push is rejected because the remote has new commits, inspect those commits before merging or overwriting. No force push is needed for a normal update.
+---
 
-## Fresh GitHub repository (only if you need one)
-
-Create an empty public repository, then execute the following in the extracted folder, using the HTTPS URL of your new repository.
-
-```sh
-git init
-git add .
-git commit -m "Publish portfolio"
-git branch -M main
-git remote add origin YOUR_REPOSITORY_HTTPS_URL
-git push -u origin main
-```
-
-In repository Settings → Pages, select Deploy from a branch → main → /(root), then save. The published URL will be shown after deployment.
-
-## Contact form
-
-The existing endpoint is https://formspree.io/f/mrpkogej. No change to the Formspree account is necessary. Verify that notifications go to abhinayakuchi@gmail.com. A successful submission confirms acceptance by Formspree; confirm mailbox delivery separately. Your visitors can use the email app option if an online submission fails.
-
-## Interactive features
-
-The Analytics Lab uses 96 synthetic retail records. It is an interactive demonstration independent of the real project datasets. The displayed KPIs and chart values are calculated from the selected records, and CSV export uses the same filtered rows.
-
-Ask Abhinaya is a local curated Q&A assistant (rule-based, not an LLM or RAG service). It answers questions about this portfolio and links to relevant project, skill and résumé information. It does not transmit chat messages to a remote AI service.
-
-Theme choice is stored in the visitor's browser. No visitor tracking is active by default and no external AI API is configured.
-
-## File structure and maintenance
-
-- index.html — entry point, metadata and contact form markup
-- style.css — responsive design, theme overrides and new feature styles
-- portfolio.js — original compiled React bundle with project and content updates
-- extras.js — readable analytics, learning, vision, theme and Q&A functionality
-- contact.js — Formspree submission, validation and status messages
-- abhinaya.webp — original photograph
-- Abhinaya_Kuchi_Resume.pdf — uploaded résumé
-- projects/ and certificates/ — existing media
-- font*.woff2, ak.svg — local fonts and brand mark
-- blog/ — five standalone technical articles
-- blog-data.js, blog-list.js, blog-page.js, blog.css — search, layout and article features
-- analytics-config.js, analytics.js — optional analytics configuration and consent controls
-- .nojekyll — GitHub Pages static-file publishing
-
-## Verification
-
-The bundle was evaluated in Node with a mocked browser environment and the initial React component tree was checked. Project records, sample analytics calculations, filters, CSV export and representative assistant responses were tested. The contact code and endpoint from the working portfolio are unchanged. Verify actual visual layout, project destinations and live email delivery on your browser before final sharing.
-
-## Technical blog
-
-The five articles live in blog/. Each has an individual static reading page, original article text, example code or workflow, related articles and project links where available. The site homepage has a searchable blog section with category filters. No CMS or new framework is required.
-
-## Visitor analytics setup (Google Analytics 4)
-
-Analytics is configured with the Web stream Measurement ID G-PCGDXW6Z93. The Google tag is loaded only after a visitor allows analytics. No fake statistics or third-party credentials are included. A live report is available privately in your Google Analytics account after opted-in traffic starts arriving.
-
-1. Sign in at https://analytics.google.com/ with your Gmail account.
-2. In Admin, create an Analytics account/property for your portfolio if needed. Choose Web as the data stream type. Set the Website URL to your live GitHub Pages URL (for example, https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/) and name the stream Abhinaya Portfolio.
-3. Open the Web data stream, and copy its Measurement ID beginning with G-. Before publishing, turn off Enhanced measurement in the Web stream so it does not duplicate the manually tracked events or collect additional automatic interaction events.
-4. The supplied analytics-config.js already contains your Measurement ID. You only need to change it if you move to another Web stream. Current value:
-
-```js
-window.PORTFOLIO_GA_MEASUREMENT_ID = "G-PCGDXW6Z93";
-```
-
-5. Commit/push the updated file with the rest of the portfolio. No Google account password, API secret or credentials belong in your repository.
-6. Open the published portfolio and click Allow analytics in the preference card. Visit a blog article, use the résumé link or project link, and download an analytics lab CSV. Open GA4 Reports → Realtime to verify that events arrive. Normal reports may take longer to populate. Use Reports for users, pages, traffic acquisition and general device/geographic reporting.
-7. Look for manual events resume_download, project_link_click, blog_article_open and lab_csv_download. Counts include consenting visitors whose browsers permit analytics, so they may differ from total actual activity. A click indicates intent to download/open rather than a verified completed operation.
-
-Analytics is optional. No Google script loads until a visitor allows analytics. Visitors can reopen Privacy & analytics in the footer to decline future analytics. Contact form field contents and Q&A input are not manually collected by this integration. Data collection is limited to page visits and the named interaction events. Configuration and live traffic have to be verified in your own GA4 account. The privacy controls are implementation features; confirm that your published site's privacy notice and account configuration meet your applicable obligations.
+**Interested in working together?** Reach me at [abhinayakuchi@gmail.com](mailto:abhinayakuchi@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337).
