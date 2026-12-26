@@ -4,6 +4,9 @@
 
 A personal portfolio website showcasing my technical skills, data analytics projects, development experience, certifications and learning journey.
 
+<a href="https://abhinayakuchi-portfolio.netlify.app/profile.html">
+  <img src="https://img.shields.io/badge/Digital%20Profile-Visit%20Now-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Digital Profile">
+</a>
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/kuchi-abhinaya-portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337)
